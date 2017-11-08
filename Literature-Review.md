@@ -7,40 +7,45 @@ Buğra YILMAZ
 Esra Nur YÜCEL
 
 Cankaya University, Turkey
-1. Design and Implementation of a Virtual Local Area Network with using Cisco
-Operating System
+
+**# 1. Design and Implementation of a Virtual Local Area Network with using Cisco**
+**# Operating System**
 Hubs, switches and routers. They are most important devices for network designing. Hubs
 were using in early 10BASE-T networks in 90’s. In the following years switches are using in
 networks instead of hubs even today. Switches are connect end devices in same network and
 using for frame switching in networks. Routers have been using in networks from the
 beginning. They are routing packets between different networks. Also that two device is the
-name resource of Cisco’s number one topic, Routing and Switching.
+name resource of Cisco’s number one topic, Routing and Switching.    
 LAN technology was a main technology in networks; However, network engineers
 realized, LAN technology with time. IEE developed a new network technology can be used
 together with LANs. That technologs' name is VLAN. Now we look at difference between
 LANs and VLANs.
-• VLANs have better performance than LANs.
-• In VLANs, Network administration work is less when compared to LANs. LANs require
+    
+* VLANs have better performance than LANs.
+* In VLANs, Network administration work is less when compared to LANs. LANs require
 physical administration as the need for recabling, the location of the user changes,
 reconfiguration of routers, addressing the new station and hubs arises.
-• VLANs reduce the need for expensive routers. Thus, the vlan reduces the cost.
-• Data transmission is more secure on VLANs.
-• VLANs reduce latency, switches are used instead of routers unlike in traditional LANs,
+* VLANs reduce the need for expensive routers. Thus, the vlan reduces the cost.
+* Data transmission is more secure on VLANs.
+* VLANs reduce latency, switches are used instead of routers unlike in traditional LANs,
 VLAN creates broadcast domains and VLANs can help to minimize traffic. For example,
 if the broadcast traffic is meant for ten users, they can be placed on ten different VLANs
 which will in turn reduce the traffic.
+
 Association’s developed many standards, protocols and technologies used with routers
 and switches during this time period. One of these technologies is Virtual LAN (VLAN) and
 its protocols.
+
 [1]By default, switches break up collision domains and routers break up broadcast domains.
 Nowadays, modern network design is characterized by a flatter architecture when compared
 to earlier designs. Switches are key devices for that modern flatter architecture. Well, how do
 we break up broadcast domains in network which builded only switches? By creating VLANs
 using switches. Using VLAN technology, logical networks are created on the devices that
 support this technology.[2] These logical networks are actually split broadcast domains. 
-Figure 1: shows an example of VLAN as Logically Defined Networks. There are 3 separate
-departments: engineering, marketing and accounting departments. Each department is
-assigned to another VLAN.
+
+
+![Figure 1: shows an example of VLAN as Logically Defined Networks. There are 3 separate departments: engineering, marketing and accounting departments. Each department is assigned to another VLAN.](https://www.cisco.com/c/dam/en/us/td/i/000001-100000/15001-20000/16501-17000/16751.ps/_jcr_content/renditions/16751.jpg)
+
 [3] VLANs make easy to create and administration of logical groups which can
 communicate among themselves. Of course they must be on the same LAN. VLANs also
 simplify administration of moves, adds, removes and all other changes in hosts of these
