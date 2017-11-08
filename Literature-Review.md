@@ -99,6 +99,7 @@ use laptops, mobile phones, tablets etc. Hosts can stay connected to network uni
 even if they move across the campus.
 
 **VLAN and Cloud Technology**
+
 Cloud technology is the simplest online storage service that provides operational
 convenience with web-based applications that do not require any installation. All the
 applications, programs and data stored on the internet in the cloud, we can easily provide
