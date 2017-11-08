@@ -43,6 +43,8 @@ we break up broadcast domains in network which builded only switches? By creatin
 using switches. Using VLAN technology, logical networks are created on the devices that
 support this technology.[2] These logical networks are actually split broadcast domains.
 
+[How Virtual local area network Configuration, Works on Cisco Switches](http://www.ciscotr.com/vlan-konfigurasyonu-2.html)
+
 
 
 ![Figure 1: shows an example of VLAN as Logically Defined Networks. There are 3 separate departments: engineering, marketing and accounting departments. Each department is assigned to another VLAN.](https://www.cisco.com/c/dam/en/us/td/i/000001-100000/15001-20000/16501-17000/16751.ps/_jcr_content/renditions/16751.jpg)
