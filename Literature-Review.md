@@ -8,7 +8,7 @@ Esra Nur YÜCEL
 
 Cankaya University, Turkey
 
-** 1. Design and Implementation of a Virtual Local Area Network with using Cisco Operating System**
+**1. Design and Implementation of a Virtual Local Area Network with using Cisco Operating System**
 
 Hubs, switches and routers. They are most important devices for network designing. Hubs
 were using in early 10BASE-T networks in 90’s. In the following years switches are using in
