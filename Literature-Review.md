@@ -18,9 +18,9 @@ beginning. They are routing packets between different networks. Also that two de
 name resource of Cisco’s number one topic, Routing and Switching.
     
    LAN technology was a main technology in networks; However, network engineers
-realized, LAN technology with time. IEE developed a new network technology can be used
+realized, LAN technology with time. IEEE developed a new network technology can be used
 together with LANs. That technologs' name is VLAN. Now we look at difference between
-LANs and VLANs.
+LANs and VLANs. Difference can be summarized as:
     
 * VLANs have better performance than LANs.
 * In VLANs, Network administration work is less when compared to LANs. LANs require
