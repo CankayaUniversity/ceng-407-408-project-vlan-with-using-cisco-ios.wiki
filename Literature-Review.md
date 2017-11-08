@@ -144,7 +144,7 @@ vSwitch route the frame to physical NIC or to VM which connected to the same VLA
    vSwitch support more than one VLAN in these interfaces. Using VLAN tagging in its
 physical NICs. Based on the 12-bit VLAN ID field defined in the IEEE 802.1Q standard.
 
-**Buffer overflow: is one of the Main problems on switches**
+**3. Buffer overflow: is one of the Main problems on switches**
 
 [13] Cisco IOS can not handle a specially crafted Virtual Trunking Protocol(VTP)  summary advertisement  with an overly long VLAN name. Buffer overflow vulnerability can allow a remote or unauthenticated attacker to execute arbitrary code. Also this vulnerability can cause a denial-of-service condition. Cisco's VLAN Trunking Protocol adds, deletes, and renames the Virtual Local Area Network throughout the entire network. The Virtual Trunking Protocol is supported by IOS and CentOS operating systems. There are a buffer overflow vulnerability in some versions of IOS and CatOS when their handling of certain VTP summary advertisements.Depending on local network configuration, reaching the target system on a trunk enabled port may limit the systems from which the attacker can stage an attack. Following the workarounds can lead to a security vulnerability. VTP domain password can applied. VTP domain password is standard suggested practice.
 
