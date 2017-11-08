@@ -114,6 +114,7 @@ computing. The most important supporter for all virtualisations is the Internet 
 computer network technologies. It turns out that the computer network itself needs to be
 virtualized. Several new standards and technologies have been developed for network
 virtualization.
+[Subharthi Paul and Raj Jain. (2013, 11 November). IEEE Communications Magazine.](http://ieeexplore.ieee.org/abstract/document/6658648/)
 
 [12] VLAN is important technology of all network branches. Cloud computing is one of
 them. Data centers are most important places for the cloud computing. In addition to virtual
