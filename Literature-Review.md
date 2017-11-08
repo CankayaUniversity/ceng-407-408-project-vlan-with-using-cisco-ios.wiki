@@ -98,7 +98,7 @@ original IP addresses when they move from one access point to another. These hos
 use laptops, mobile phones, tablets etc. Hosts can stay connected to network uninterrupted
 even if they move across the campus.
 
-**VLAN and Cloud Technology**
+**2. VLAN and Cloud Technology**
 
 Cloud technology is the simplest online storage service that provides operational
 convenience with web-based applications that do not require any installation. All the
