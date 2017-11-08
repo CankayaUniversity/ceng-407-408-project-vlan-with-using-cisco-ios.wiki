@@ -41,7 +41,8 @@ Nowadays, modern network design is characterized by a flatter architecture when 
 to earlier designs. Switches are key devices for that modern flatter architecture. Well, how do
 we break up broadcast domains in network which builded only switches? By creating VLANs
 using switches. Using VLAN technology, logical networks are created on the devices that
-support this technology.[2] These logical networks are actually split broadcast domains. 
+support this technology.[2] These logical networks are actually split broadcast domains.
+
 
 
 ![Figure 1: shows an example of VLAN as Logically Defined Networks. There are 3 separate departments: engineering, marketing and accounting departments. Each department is assigned to another VLAN.](https://www.cisco.com/c/dam/en/us/td/i/000001-100000/15001-20000/16501-17000/16751.ps/_jcr_content/renditions/16751.jpg)
