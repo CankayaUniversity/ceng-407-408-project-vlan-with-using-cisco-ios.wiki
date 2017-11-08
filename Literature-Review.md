@@ -10,13 +10,14 @@ Cankaya University, Turkey
 
 **1. Design and Implementation of a Virtual Local Area Network with using Cisco Operating System**
 
-Hubs, switches and routers. They are most important devices for network designing. Hubs
+   Hubs, switches and routers. They are most important devices for network designing. Hubs
 were using in early 10BASE-T networks in 90’s. In the following years switches are using in
 networks instead of hubs even today. Switches are connect end devices in same network and
 using for frame switching in networks. Routers have been using in networks from the
 beginning. They are routing packets between different networks. Also that two device is the
-name resource of Cisco’s number one topic, Routing and Switching.    
-LAN technology was a main technology in networks; However, network engineers
+name resource of Cisco’s number one topic, Routing and Switching.
+    
+   LAN technology was a main technology in networks; However, network engineers
 realized, LAN technology with time. IEE developed a new network technology can be used
 together with LANs. That technologs' name is VLAN. Now we look at difference between
 LANs and VLANs.
@@ -32,11 +33,11 @@ VLAN creates broadcast domains and VLANs can help to minimize traffic. For examp
 if the broadcast traffic is meant for ten users, they can be placed on ten different VLANs
 which will in turn reduce the traffic.
 
-Association’s developed many standards, protocols and technologies used with routers
+   Association’s developed many standards, protocols and technologies used with routers
 and switches during this time period. One of these technologies is Virtual LAN (VLAN) and
 its protocols.
 
-[1]By default, switches break up collision domains and routers break up broadcast domains.
+[1] By default, switches break up collision domains and routers break up broadcast domains.
 Nowadays, modern network design is characterized by a flatter architecture when compared
 to earlier designs. Switches are key devices for that modern flatter architecture. Well, how do
 we break up broadcast domains in network which builded only switches? By creating VLANs
@@ -103,7 +104,7 @@ even if they move across the campus.
 
 **2. VLAN and Cloud Technology**
 
-Cloud technology is the simplest online storage service that provides operational
+   Cloud technology is the simplest online storage service that provides operational
 convenience with web-based applications that do not require any installation. All the
 applications, programs and data stored on the internet in the cloud, we can easily provide
 access to programs and data. Cloud-based services that provide convenience for users and
@@ -114,32 +115,33 @@ computing. The most important supporter for all virtualisations is the Internet 
 computer network technologies. It turns out that the computer network itself needs to be
 virtualized. Several new standards and technologies have been developed for network
 virtualization.
+
 [Subharthi Paul and Raj Jain. (2013, 11 November). IEEE Communications Magazine.](http://ieeexplore.ieee.org/abstract/document/6658648/)
 
 [12] VLAN is important technology of all network branches. Cloud computing is one of
 them. Data centers are most important places for the cloud computing. In addition to virtual
 machine is one of the most important atomic units of a modern data center.
 
-Server virtualization is a key component in cloud computing, offering native agility,
+   Server virtualization is a key component in cloud computing, offering native agility,
 standardization, mobility, and resilience to applications deployed in such environments. At
 the same time server virtualization create simple but challenging problem: How to control
 Virtual Machine traffic inside of a hypervisor.
 
-VLAN is the best traffic isolation way for virtual networking solutions. Imagine two VM
+   VLAN is the best traffic isolation way for virtual networking solutions. Imagine two VM
 connect same VLAN, they can exchange frames. If they connect from different VLANs, VMs
 isolated to each other. If necessary, router as a layer 3 device is solution for connects them.
 
-VMware created the concept of the virtual switch in the early 2000’s. Briefly, simplified
+   VMware created the concept of the virtual switch in the early 2000’s. Briefly, simplified
 Layer 2 Ethernet switch software working on hypervisor for control VM traffic.
 
 
-vSwitch is used the physical NICs as uplinks, conducting VM traffic beyond the
+   vSwitch is used the physical NICs as uplinks, conducting VM traffic beyond the
 access switch. vSwitch can forward frames between VM and physical switch. All VMs
 emulates at least one NIC. Real ethernet frames sending and receiving by that virtual
 technology. vSwitch decides the road of frames, after analyzing the destination MAC address.
 vSwitch route the frame to physical NIC or to VM which connected to the same VLAN.
 
-vSwitch support more than one VLAN in these interfaces. Using VLAN tagging in its
+   vSwitch support more than one VLAN in these interfaces. Using VLAN tagging in its
 physical NICs. Based on the 12-bit VLAN ID field defined in the IEEE 802.1Q standard.
 
 **References**
