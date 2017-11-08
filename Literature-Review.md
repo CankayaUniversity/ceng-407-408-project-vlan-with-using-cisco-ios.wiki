@@ -144,29 +144,44 @@ vSwitch route the frame to physical NIC or to VM which connected to the same VLA
    vSwitch support more than one VLAN in these interfaces. Using VLAN tagging in its
 physical NICs. Based on the 12-bit VLAN ID field defined in the IEEE 802.1Q standard.
 
+**Buffer overflow: is one of the Main problems on switches**
+
+[13] Cisco IOS can not handle a specially crafted Virtual Trunking Protocol(VTP)  summary advertisement  with an overly long VLAN name. Buffer overflow vulnerability can allow a remote or unauthenticated attacker to execute arbitrary code. Also this vulnerability can cause a denial-of-service condition. Cisco's VLAN Trunking Protocol adds, deletes, and renames the Virtual Local Area Network throughout the entire network. The Virtual Trunking Protocol is supported by IOS and CentOS operating systems. There are a buffer overflow vulnerability in some versions of IOS and CatOS when their handling of certain VTP summary advertisements.Depending on local network configuration, reaching the target system on a trunk enabled port may limit the systems from which the attacker can stage an attack. Following the workarounds can lead to a security vulnerability. VTP domain password can applied. VTP domain password is standard suggested practice.
+
+Workarounds:
+	
+* Administrators are advised to apply the appropriate update.
+* Administrators are advised to set passwords on VTP domains.
+* Administrators are advised to restrict access to affected devices.
+* Administrators are advised to monitor affected systems for signs of suspicious activities
+
+[Cisco IOS VTP VLAN Buffer Overflow Vulnerability](https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/Cisco-SA-20060913-CVE-2006-4776)
+
 **References**
-1. Lammle, T. (2013). CCNA Routing and Switching Complete Study Guide.
-Indianapolis, IN, USA: John Wiley & Sons, pp. 460
+1. Lammle, T. (2013). _CCNA Routing and Switching Complete Study Guide._
+_Indianapolis_, IN, USA: John Wiley & Sons, pp. 460
 2. How Virtual local area network Configuration, Works on Cisco Switches
 http://www.ciscotr.com/vlan-konfigurasyonu-2.html
 3. IEEE Computer Society, “IEEE Standard for Local and metropolitan area networks,”
-Virtual Bridged Local Area Networks. 2006, pp. 2.
-4. “VLANs are often associated with IP subnetworks”, Cisco Connected Grid Ethernet
-Switch Module Software Interface Card Configuration Guide, pp.11-1
-5. Odom, W. (2016). CCENT/CCNA ICND1 100-105 Official Cert Guide. Indianapolis,
+_Virtual Bridged Local Area Networks_. 2006, pp. 2.
+4. “VLANs are often associated with IP subnetworks”, _Cisco Connected Grid Ethernet_
+_Switch Module Software Interface Card Configuration Guide_, pp.11-1
+5. Odom, W. (2016). _CCENT/CCNA ICND1 100-105 Official Cert Guide_. Indianapolis,
 IN, USA: Cisco Press, pp. 245.
 6. Cisco, “Catalyst 4500 Series Switch Software Configuration Guide, IOS XE 3.10.0E,”
-Understanding and Configuring VLANs. pp.1.
+_Understanding and Configuring VLANs_. pp.1.
 7. M. Yu, J. Rexford, X. Sun, S.Rao and N.Feamster, “A Survey of Virtual LAN Usage
-in Campus Networks,” IEEE Communications Magazine, pp. 99, 2011.
-8. Hucaby, D. (2015). CCNP Routing and Switching SWITCH 300-115 Official Cert
-Guide. Indianapolis, IN, USA: Cisco Press, pp. 101-102.
-9. Kocharians, N. and Palúch, P. (2015). CCIE Routing and Switching v5.0 Official Cert
-Guide, Volume 1, Fifth Edition. Indianapolis, IN, USA: Cisco Press, pp. 69.
+in Campus Networks,” _IEEE Communications Magazine_, pp. 99, 2011.
+8. Hucaby, D. (2015). _CCNP Routing and Switching SWITCH 300-115 Official Cert_
+_Guide_. Indianapolis, IN, USA: Cisco Press, pp. 101-102.
+9. Kocharians, N. and Palúch, P. (2015). _CCIE Routing and Switching v5.0 Official Cert_
+_Guide_, Volume 1, Fifth Edition. Indianapolis, IN, USA: Cisco Press, pp. 69.
 10. M. Yu, J. Rexford, X. Sun, S.Rao and N.Feamster, “A Survey of Virtual LAN Usage
-in Campus Networks,” IEEE Communications Magazine, pp. 101, 2011.
-11. Subharthi Paul and Raj Jain. (2013, 11 November). IEEE Communications Magazine.
+in Campus Networks,” _IEEE Communications Magazine_, pp. 101, 2011.
+11. Subharthi Paul and Raj Jain. (2013, 11 November). _IEEE Communications Magazine_.
 http://ieeexplore.ieee.org/abstract/document/6658648/
-12. Santana, G, A, A. (2016). CCNA Cloud CLDFND 210-451 Official Cert Guide.
+12. Santana, G, A, A. (2016). _CCNA Cloud CLDFND 210-451 Official Cert Guide_.
 Indianapolis, IN, USA: Cisco Press, pp. 152-154.
+13. Cisco, (2006, 13 September). _Security Advisories and Alerts_
+https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/Cisco-SA-20060913-CVE-2006-4776
 
