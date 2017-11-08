@@ -51,27 +51,32 @@ communicate among themselves. Of course they must be on the same LAN. VLANs also
 simplify administration of moves, adds, removes and all other changes in hosts of these
 logical groups. VLANs are often associated with IP subnetworks. [4] For example, all the
 end stations in a particular IP the subnet belongs to the same VLAN.
+
 [5] Use more VLANs which have a small number of devices improve campus LANs in
 many ways.
-• VLANs reduce CPU overhead on devices by reducing the number of devices.
-• VLANs reduce security risks by reducing the copies of frames sent and receive
+
+* VLANs reduce CPU overhead on devices by reducing the number of devices.
+* VLANs reduce security risks by reducing the copies of frames sent and receive
 unnecessarily.
-• Also another security advantage is VLANs keep important data inside VLAN, hosts
+* Also another security advantage is VLANs keep important data inside VLAN, hosts
 who in other VLANs can’t see any data from other VLANs even if in same campus
 LAN.
-• Network engineers are more flexible to design networks with VLANs. Engineers can
+* Network engineers are more flexible to design networks with VLANs. Engineers can
 create VLANs by campus LAN requirements.
-• Problems in one VLAN don’t effect all campus LAN and can solve quickly within
+* Problems in one VLAN don’t effect all campus LAN and can solve quickly within
 inoperative VLAN.
+
 [6] Packets can’t pass directly to another VLAN in same switch or connected different
 switches. If you want connect VLANs to another VLAN, you must add router to network
 design or use Layer 3 switches (multilayer switch) instead of Layer 2 switches.
+
 [7] Two types of ports are use in VLANs. Access ports and trunk ports. Administrators
 can choose right type for configure VLAN. Switches’ access ports are used for connected to a
 host and trunk ports are used for connected to other switches. An access port work in single
 VLAN. Administrator can create an access port by statically configured or dynamically
 assigned. Also a trunk ports works in multiple VLANs, and they can be created manually
 configured or run with a protocol like VLAN Trunking Protocol (VTP).
+
 [8] Number of links between switches increase quickly when adding new VLANs to
 network. That situation forced associations and network engineers to find a new solution for
 reduce cabling and efficient use of physical interfaces. End of that process, the solution was
@@ -79,48 +84,60 @@ VLAN Trunks. A trunk link can transport more than one VLAN through a single swit
 Trunk links are most beneficial when switches are connected to other switches or routers. A
 trunk link is available for all active VLANs. Active VLANs can transport frames between
 switches using a single trunk link.
+
 [9] To know to which VLAN a frame belongs, the sending switch, router, or PC adds a
 header to the original frame, with that header having a field in which to place the VLAN ID of
 the associated VLAN. In this way, one trunk link can be enough for all VLANs. Two main
 trunking protocols available for adding VLAN ID to the header. Inter-Switch Link (ISL)
 defined by Cisco and 802.1Q defined by IEEE. Nowadays, many network devices even
 Cisco’s recent switches support only 802.1Q.
+
 [10] Host mobility can be easier with VLANs. If administrators want to use wireless in
 network, they allocate a single VLAN for wireless network. In this way, hosts can retain their
 original IP addresses when they move from one access point to another. These hosts can be
 use laptops, mobile phones, tablets etc. Hosts can stay connected to network uninterrupted
 even if they move across the campus.
-VLAN and Cloud Technology
+
+**VLAN and Cloud Technology**
 Cloud technology is the simplest online storage service that provides operational
 convenience with web-based applications that do not require any installation. All the
 applications, programs and data stored on the internet in the cloud, we can easily provide
 access to programs and data. Cloud-based services that provide convenience for users and
 their daily lives and save them from hardware hitches have been around 3 years for my life.
+
 [11] Network virtualization is the key to the current and future success of cloud
 computing. The most important supporter for all virtualisations is the Internet and various
 computer network technologies. It turns out that the computer network itself needs to be
 virtualized. Several new standards and technologies have been developed for network
 virtualization.
+
 [12] VLAN is important technology of all network branches. Cloud computing is one of
 them. Data centers are most important places for the cloud computing. In addition to virtual
 machine is one of the most important atomic units of a modern data center.
+
 Server virtualization is a key component in cloud computing, offering native agility,
 standardization, mobility, and resilience to applications deployed in such environments. At
 the same time server virtualization create simple but challenging problem: How to control
 Virtual Machine traffic inside of a hypervisor.
+
 VLAN is the best traffic isolation way for virtual networking solutions. Imagine two VM
 connect same VLAN, they can exchange frames. If they connect from different VLANs, VMs
 isolated to each other. If necessary, router as a layer 3 device is solution for connects them.
+
 VMware created the concept of the virtual switch in the early 2000’s. Briefly, simplified
 Layer 2 Ethernet switch software working on hypervisor for control VM traffic.
+
+
 vSwitch is used the physical NICs as uplinks, conducting VM traffic beyond the
 access switch. vSwitch can forward frames between VM and physical switch. All VMs
 emulates at least one NIC. Real ethernet frames sending and receiving by that virtual
 technology. vSwitch decides the road of frames, after analyzing the destination MAC address.
 vSwitch route the frame to physical NIC or to VM which connected to the same VLAN.
+
 vSwitch support more than one VLAN in these interfaces. Using VLAN tagging in its
 physical NICs. Based on the 12-bit VLAN ID field defined in the IEEE 802.1Q standard.
-References
+
+**References**
 1. Lammle, T. (2013). CCNA Routing and Switching Complete Study Guide.
 Indianapolis, IN, USA: John Wiley & Sons, pp. 460
 2. How Virtual local area network Configuration, Works on Cisco Switches
