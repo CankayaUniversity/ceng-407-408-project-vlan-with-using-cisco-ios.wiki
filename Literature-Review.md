@@ -1,14 +1,22 @@
-## **Literature Review**
+## **A Review of the Computer Science Literature Design and Implementation of a Virtual Local Area Network with using Cisco Operating System**
 
-Özde ÖZAŞ
+Özde ÖZAŞ, Buğra YILMAZ, Esra Nur YÜCEL
 
-Buğra YILMAZ
-
-Esra Nur YÜCEL
+{c1311043,c1311061,c1311063}@student.cankaya.edu.tr
 
 Cankaya University, Turkey
 
-**1. Design and Implementation of a Virtual Local Area Network with using Cisco Operating System**
+November 26, 2017
+
+**Abstract**
+
+The purpose of this document is describing the and implementation of a Virtual Local Area Network with using Cisco Operating System. This design aims to design VLANs are commonly incorporated into network design making it easier for a network to support the goals of an organization. The project will cover how to code VLANs and VLAN trunks. It will also examine security considerations and strategies relating to VLANs and trunks, and best practices for VLAN implementation and design. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. 
+
+**1. Introduction**
+
+In recent years there has been rapid growth in cloud computing, social networking technologies and internetworking technologies. Therefore, the need is increasing with each passing day that the Network Engineers all over the world. Network performance is an important factor in the productivity of an organization. One of the technologies used to improve network performance is the separation of large broadcast domains into smaller ones. Network Engineers want to reduce the need for expensive routers. In addition to this,they want to  data transmission that is more secure,minimize traffic. The project has become necessary to develop due to lack of these cloud computing, social networking technologies and internetworking technologies. Because of the above reasons, A virtual local area network (VLAN) will be investigated and applied in this project.
+
+**1. 1. Design and Implementation of a Virtual Local Area Network with using Cisco Operating System**
 
    Hubs, switches and routers. They are most important devices for network designing. Hubs
 were using in early 10BASE-T networks in 90’s. In the following years switches are using in
