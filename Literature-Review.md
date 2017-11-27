@@ -165,6 +165,10 @@ Workarounds:
 
 [Cisco IOS VTP VLAN Buffer Overflow Vulnerability](https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/Cisco-SA-20060913-CVE-2006-4776)
 
+**4.Conclusion**
+
+The purpose of this project is to design VLAN that make easy to create and administration of logical groups which can communicate among themselves. VLAN as Logically Defined Networks. Using VLAN technology, logical networks are created on the devices that support this technology. This technology(VLAN) allows the reduce CPU overhead on devices by reducing the number of devices reduce security risks by reducing the copies of frames sent and receive unnecessarily.Also another security advantage is VLANs keep important data inside VLAN, hosts who in other VLANs can’t see any data from other VLANs even if in same campus LAN.It is more flexible to design networks with VLANs.
+
 **References**
 1. Lammle, T. (2013). _CCNA Routing and Switching Complete Study Guide._
 _Indianapolis_, IN, USA: John Wiley & Sons, pp. 460
