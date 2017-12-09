@@ -34,6 +34,7 @@ _Figure 1: shows an example of VLAN as Logically Defined Networks. There are 3 s
 
 Using VLAN technology, logical networks are created on the devices that support this technology. Cisco IOS (Internetworking Operating Systems) and Packet Tracer Simulation program will be used to coding the switches and network design in this project. This technology(VLAN) allows the reduce CPU overhead on devices by reducing the number of devices reduce security risks by reducing the copies of frames sent and receive unnecessarily.Also another security advantage is VLANs keep important data inside VLAN, hosts who in other VLANs can’t see any data from other VLANs even if in same campus LAN.Network engineers are more flexible to design networks with VLANs. Engineers can create VLANs by campus LAN requirements.Problems in one VLAN don’t effect all campus LAN and can solve quickly within inoperative VLAN.This project creates opportunities such as flexible, efficient cost, more secure,minimize traffic etc.
 ![Network Diagram](https://www.cisco.com/c/dam/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002a.gif)
+
 _Figure 2: Network Diagram. This project is an example that uses the network setup shown in the diagram above._
 
 References
