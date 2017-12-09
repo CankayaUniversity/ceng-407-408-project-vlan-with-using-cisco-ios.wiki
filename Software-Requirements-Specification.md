@@ -1,9 +1,22 @@
-* [WebSite](https://vlan-project.wixsite.com/vlan-project)
-
 ## Design and Implementation of a Virtual Local Area Network with using Cisco Operating System
 
 ### Özde ÖZAŞ-201311043,  Buğra YILMAZ-201311061, Esra Nur YÜCEL-201311063
 ### 27/11/2017
+
+<div><h4>Table of Contents</h4>
+  <ul>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#1-introduction">Introduction</a>
+    <ul>
+      <li><a href="#heading-111">Heading 1.1.1</a></li>
+      <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  some bold italic</a>
+    </ul></li>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#history">History</a>
+    <ul>
+      <li><a href="#heading-201">Heading 2.0.1</a></li>
+    </ul></li>
+  </ul>
+</div>
+
 
 ### List of Figures
 * Figure 1 : An example of VLAN as Logically Defined Networks
