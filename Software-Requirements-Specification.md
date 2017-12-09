@@ -217,29 +217,29 @@ _Figure 7_ shows VoIP Management use case diagram. Diagram explains basic operat
 
 Minimum requirement for attend to VLAN is any device which have internet connection.
 
-### Software System attributes
+### 3.4 Software System attributes
 
-**Portability**
+**3.4.1. Portability**
 There is no portability  requirement.
 
-**Performance**
+**3.4.2. Performance**
 VLANs increase the connection speed of all network.
 VLANs are provide more secure connections for networks
 VLANs are decrease CPU overhead of network devices.	
 
-**Usability**	
+**3.4.3. Usability**	
 There is no usability  requirement.
 
-**Adaptability**
+**3.4.4. Adaptability**
 * VLANs created with very basic logic for Cisco Network devices in this project.
 * Commands can adaptable easily for non-Cisco Network devices.
 
-**Scalability**
+**3.4.5. Scalability**
 * Networks have scability for VLANs. Admin can create 1-4096 VLANs in one Network.
 * Also he/she can delete any VLAN except VLAN 1.
 * VLANs have scability. Admin add or delete interfaces as network allows. 
 
-**Safety Requirement**
+### 3.5 Safety Requirement
 * Since only one participant uses the system at a time, there is no safetyrequirement.
 	
 ## 4. REFERENCES
