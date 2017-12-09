@@ -48,7 +48,7 @@ The second part of the document describes functionalities of a Virtual Local Are
 
 ### Product Perspective
 
-Virtual Local Area Network Project is  defined Networks for  making easy to create and administration of logical groups which can communicate among themselves. In our Virtual Local Area Newtwork Project, Figure 3 explains that there are  6 different types of VLANs. with a total of 8 VLANs created.
+Virtual Local Area Network Project is  defined Networks for  making easy to create and administration of logical groups which can communicate among themselves. In our Virtual Local Area Newtwork Project, _Figure 3_ explains that there are  6 different types of VLANs. with a total of 8 VLANs created.
 
 Created virtual local networks;
 * VLAN-1:  Default VLAN
@@ -64,7 +64,7 @@ _Figure 3:  Prototype 1_
 
 ### Development Methodology
 
-For developing the project, we are using Scrum which is an agile software development process. There are some advantages of Scrum. The essence of each Sprint is the same, but it is divided into various sub-branches that differ in their process. It is aimed primarily at developing important requirements for the project. Scrum provides an environment that allows to build up a strong team. We define a 'goal' each time and every time, we do try to reach it together. Scrum shows the overall scenery of our on-going project. After every sprint, we have a new release which provides  the chance to try newly implemented components of the product (continuous integration). [4] Figure 4 represents four sprints of the project on the table. We schedule meetings every week and we discuss about both the implemented components and the future ones. Development team should have a daily meeting every morning which should be maximum 15 minutes. With this daily meeting, everybody knoweach other’s tasks. This meeting is an opportunity for the Scrum Team to develop itself. We can reduce the risk of conflicts and this makes development faster.It is better to show everything you’ve got and make the best of the feedback you get.Sometimes we change our components because there can be misunderstandings, but if youare working with Scrum, change is the norm and you have to tolerate changes which prevents future too large changes. Scrum is the most suitable methodology for the project.
+For developing the project, we are using Scrum which is an agile software development process. There are some advantages of Scrum. The essence of each Sprint is the same, but it is divided into various sub-branches that differ in their process. It is aimed primarily at developing important requirements for the project. Scrum provides an environment that allows to build up a strong team. We define a 'goal' each time and every time, we do try to reach it together. Scrum shows the overall scenery of our on-going project. After every sprint, we have a new release which provides  the chance to try newly implemented components of the product (continuous integration). [4] _Figure 4_ represents four sprints of the project on the table. We schedule meetings every week and we discuss about both the implemented components and the future ones. Development team should have a daily meeting every morning which should be maximum 15 minutes. With this daily meeting, everybody knoweach other’s tasks. This meeting is an opportunity for the Scrum Team to develop itself. We can reduce the risk of conflicts and this makes development faster.It is better to show everything you’ve got and make the best of the feedback you get.Sometimes we change our components because there can be misunderstandings, but if youare working with Scrum, change is the norm and you have to tolerate changes which prevents future too large changes. Scrum is the most suitable methodology for the project.
 ![All Sprints of the Project on the Table](https://i.hizliresim.com/yzO4ML.jpg)
 
 _Figure 4:  All Sprints of the Project on the Table_
@@ -122,7 +122,7 @@ Diagram:
 _Figure 5: Internet Management Use Case_
 
 **Brief Description:**
-In Internet Management diagram (Figure 3) explains the basic operations which is related to entering system of participant and admin. Participant and admin are able to use the following function: Exit. Apart from these, participant can also use the Connect function and Admin can use the Configure as Admin functions.
+In Internet Management diagram (_Figure 3_) explains the basic operations which is related to entering system of participant and admin. Participant and admin are able to use the following function: Exit. Apart from these, participant can also use the Connect function and Admin can use the Configure as Admin functions.
 
 **Initial Step by Step Description:**
 1. Participant shall connect the Internet without configure.
@@ -130,3 +130,36 @@ In Internet Management diagram (Figure 3) explains the basic operations which is
 3. If the password is invalid for the admin name, admin should re-login.
 4. Admin and Participant can exit from the connection.
 
+**Configure Management Use Case **
+
+**Use Case:**
+* Attendance VLAN
+* Create VLAN
+* VLAN name Change
+* Delete VLAN
+* Add Interface to VLAN
+* Delete Interface to VLAN
+* Create Bridges Between VLANs
+* Shutdown all Connections
+* Exit
+
+Diagram:
+![	Configure Management Use Case ](https://i.hizliresim.com/nJqLDB.jpg)
+
+_Figure 6: Configure Management  Use Case_
+
+**Brief Description:**
+_Figure 4_ shows Configure Management use case diagram. When participant entered network within the system, he/she must attend one of VLANs and Exit Internet. Admin can configure functions of Create VLAN, VLAN Name Change, Delete VLAN, Add Interfaces to VLAN, Delete Interfaces to VLAN, Create Bridges between VLANs, Shtdown All Connections and Exit in Configure Management system.
+
+**Initial Step-By-Step Description:**
+1. If participant connect the Internet, he/she attend the one of VLANs.
+2. If participant shutdown own computer or connection, he/she exit the VLAN which connected.
+3. If Admin open connection with device, he/she reach the Commond Line Interface of device.
+4. If Admin want to configure functions of device, he/she login with password initially.
+5. If Admin want to create new VLAN, he/she enter configuration interface with password and must enter number of new VLAN.
+6. If Admin want to change name of VLAN, he/she enter "name (chosen name)" command in VLAN-configuration interface.
+7. If Admin want to delete one of VLANs, he/she enter "no vlan (#vlan)" command in VLAN-configuration interface.81. If Admin want to add new participants to one of VLANs, he/she enter "switchport access vlan 4" command in interface-configuration interface.
+9. If Admin want to delete participants to one of VLANs, he/she enter "no interface vlan (#vlan)" command in interface-configuration interface.
+10. If Admin want to create bridges between VLANs, he/she build a trunk link between router and switches which include selected VLANs.
+11. If Admin want to shutdown all connections, he/she enter "shutdown" command for all interfaces in interface-configuration interface.
+12. If Admin shutdown own computer or connection, he/she exit the VLAN which connected.
