@@ -29,11 +29,11 @@
 
 ## 1. INTRODUCTION
 
-### Purpose
+### 1.1 Purpose
 
 The purpose of this document is describing the and implementation of a Virtual Local Area Network with using Cisco Operating System. This design aims to design VLANs are commonly incorporated into network design making it easier for a network to support the goals of an organization. The project will cover how to code VLANs and VLAN trunks. It will also examine security considerations and strategies relating to VLANs and trunks, and best practices for VLAN implementation and design. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the simulation. 
 
-### Scope of Project
+### 1.2 Scope of Project
 
 In recent years there has been rapid growth in cloud computing, social networking technologies and internetworking technologies. Therefore, the need is increasing with each passing day that the Network Engineers all over the world. Network performance is an important factor in the productivity of an organization. One of the technologies used to improve network performance is the separation of large broadcast domains into smaller ones. Network Engineers want to reduce the need for expensive routers. In addition to this,they want to  data transmission that is more secure,minimize traffic. The project has become necessary to develop due to lack of these cloud computing, social networking technologies and internetworking technologies. Because of the above reasons, A virtual local area network (VLAN) will be investigated and applied in this project.
 
@@ -51,13 +51,15 @@ _Figure 2: Network Diagram. This project is an example that uses the network set
 References
 1. [Network Diagram](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002.html)
 
-### Overview of the Document
+### 1.3 Glossary
+
+### 1.4 Overview of the Document
 
 The second part of the document describes functionalities of a Virtual Local Area Network : describing the and implementation of a Virtual Local Area Network with using Cisco Operating System. This design aims to design VLANs are commonly incorporated into network design making it easier for a network to support the goals of an organization. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
 
 ## 2. OVERALL DESCRIPTION
 
-### Product Perspective
+### 2.1 Product Perspective
 
 Virtual Local Area Network Project is  defined Networks for  making easy to create and administration of logical groups which can communicate among themselves. In our Virtual Local Area Newtwork Project, _Figure 3_ explains that there are  6 different types of VLANs. with a total of 8 VLANs created.
 
@@ -73,7 +75,7 @@ Created virtual local networks;
 
 _Figure 3:  Prototype 1_
 
-### Development Methodology
+### 2.1.1. Development Methodology
 
 For developing the project, we are using Scrum which is an agile software development process. There are some advantages of Scrum. The essence of each Sprint is the same, but it is divided into various sub-branches that differ in their process. It is aimed primarily at developing important requirements for the project. Scrum provides an environment that allows to build up a strong team. We define a 'goal' each time and every time, we do try to reach it together. Scrum shows the overall scenery of our on-going project. After every sprint, we have a new release which provides  the chance to try newly implemented components of the product (continuous integration). [4] _Figure 4_ represents four sprints of the project on the table. We schedule meetings every week and we discuss about both the implemented components and the future ones. Development team should have a daily meeting every morning which should be maximum 15 minutes. With this daily meeting, everybody knoweach other’s tasks. This meeting is an opportunity for the Scrum Team to develop itself. We can reduce the risk of conflicts and this makes development faster.It is better to show everything you’ve got and make the best of the feedback you get.Sometimes we change our components because there can be misunderstandings, but if youare working with Scrum, change is the norm and you have to tolerate changes which prevents future too large changes. Scrum is the most suitable methodology for the project.
 ![All Sprints of the Project on the Table](https://i.hizliresim.com/yzO4ML.jpg)
