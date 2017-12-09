@@ -314,8 +314,7 @@ There is no usability requirement.
 
 * Networks have scability for VLANs. Admin can create 1-4096 VLANs in one Network.
 * Also he/she can delete any VLAN except VLAN 1.
-* VLANs have scability. Admin add or delete interfaces as network allows. 
-* Since only one participant uses the system at a time
+* VLANs have scability. Admin add or delete interfaces as network allows.
 
 ### 3.5 Safety Requirement
 There is no safety requirement.
