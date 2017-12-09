@@ -71,13 +71,13 @@
 </div>
 
 ### List of Figures
-* Figure 1 : An example of VLAN as Logically Defined Networks
-* Figure 2 : Network Diagram
-* Figure 3 : Prototype 1
-* Figure 4 : All Sprints of the Project on the Table
-* Figure 5 : Internet Management Use Case
-* Figure 6 : Configure Management  Use Case
-* Figure 7 : VOIP Management  Use Case
+* [Figure 1 : An example of VLAN as Logically Defined Networks](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#)
+* [Figure 2 : Network Diagram](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-1)
+* [Figure 3 : Design of Prototype 1](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-2)
+* [Figure 4 : All Sprints of the Project on the Table](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-3)
+* [Figure 5 : Internet Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-4)
+* [Figure 6 : Configure Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-5)
+* [Figure 7 : VOIP Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-6)
 
 ## 1. INTRODUCTION
 
@@ -125,7 +125,7 @@ Created virtual local networks;
 
 ### ![Design of a Virtual Local Area Network](https://i.hizliresim.com/LOq16V.jpg)
 
-_Figure 3:  Prototype 1_
+_Figure 3:  Design of Prototype 1_
 
 ### 2.1.1. Development Methodology
 
