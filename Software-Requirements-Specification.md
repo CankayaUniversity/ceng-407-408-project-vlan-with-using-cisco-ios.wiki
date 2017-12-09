@@ -96,7 +96,7 @@ The purpose of this project is to design VLAN that make easy to create and admin
 _Figure 1: shows an example of VLAN as Logically Defined Networks. There are 3 separate departments: engineering, marketing and accounting departments. Each department is assigned to another VLAN._
 
 Using VLAN technology, logical networks are created on the devices that support this technology. Cisco IOS (Internetworking Operating Systems) and Packet Tracer Simulation program will be used to coding the switches and network design in this project. This technology(VLAN) allows the reduce CPU overhead on devices by reducing the number of devices reduce security risks by reducing the copies of frames sent and receive unnecessarily.Also another security advantage is VLANs keep important data inside VLAN, hosts who in other VLANs can’t see any data from other VLANs even if in same campus LAN.Network engineers are more flexible to design networks with VLANs. Engineers can create VLANs by campus LAN requirements.Problems in one VLAN don’t effect all campus LAN and can solve quickly within inoperative VLAN.This project creates opportunities such as flexible, efficient cost, more secure,minimize traffic etc.
-![Network Diagram](https://www.cisco.com/c/dam/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002a.gif)
+### ![Network Diagram](https://www.cisco.com/c/dam/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002a.gif)
 
 _Figure 2: Network Diagram. This project is an example that uses the network setup shown in the diagram above._
 
@@ -123,14 +123,14 @@ Created virtual local networks;
 * VLAN-6: VOIP Data VLAN
 * VLAN-99: Management VLAN
 
-![Design of a Virtual Local Area Network](https://i.hizliresim.com/LOq16V.jpg)
+### ![Design of a Virtual Local Area Network](https://i.hizliresim.com/LOq16V.jpg)
 
 _Figure 3:  Prototype 1_
 
 ### 2.1.1. Development Methodology
 
 For developing the project, we are using Scrum which is an agile software development process. There are some advantages of Scrum. The essence of each Sprint is the same, but it is divided into various sub-branches that differ in their process. It is aimed primarily at developing important requirements for the project. Scrum provides an environment that allows to build up a strong team. We define a 'goal' each time and every time, we do try to reach it together. Scrum shows the overall scenery of our on-going project. After every sprint, we have a new release which provides  the chance to try newly implemented components of the product (continuous integration). [4] _Figure 4_ represents four sprints of the project on the table. We schedule meetings every week and we discuss about both the implemented components and the future ones. Development team should have a daily meeting every morning which should be maximum 15 minutes. With this daily meeting, everybody knoweach other’s tasks. This meeting is an opportunity for the Scrum Team to develop itself. We can reduce the risk of conflicts and this makes development faster.It is better to show everything you’ve got and make the best of the feedback you get.Sometimes we change our components because there can be misunderstandings, but if youare working with Scrum, change is the norm and you have to tolerate changes which prevents future too large changes. Scrum is the most suitable methodology for the project.
-![All Sprints of the Project on the Table](https://i.hizliresim.com/yzO4ML.jpg)
+### ![All Sprints of the Project on the Table](https://i.hizliresim.com/yzO4ML.jpg)
 
 _Figure 4:  All Sprints of the Project on the Table_
 
@@ -182,7 +182,7 @@ There are no external communications interface requirements.
 * Exit
  
 Diagram:
-![Internet Management Use Case](https://i.hizliresim.com/V3Jv7j.jpg)
+### ![Internet Management Use Case](https://i.hizliresim.com/V3Jv7j.jpg)
 
 _Figure 5: Internet Management Use Case_
 
@@ -209,7 +209,7 @@ In Internet Management diagram (_Figure 3_) explains the basic operations which 
 * Exit
 
 Diagram:
-![	Configure Management Use Case ](https://i.hizliresim.com/nJqLDB.jpg)
+### ![	Configure Management Use Case ](https://i.hizliresim.com/nJqLDB.jpg)
 
 _Figure 6: Configure Management  Use Case_
 
@@ -243,7 +243,7 @@ _Figure 4_ shows Configure Management use case diagram. When participant entered
 * Exit
 
 Diagram:
-![VOIP Management  Use Case](https://i.hizliresim.com/1GAMo5.jpg)
+### ![VOIP Management  Use Case](https://i.hizliresim.com/1GAMo5.jpg)
 
 _Figure 7: VOIP Management  Use Case_
 
