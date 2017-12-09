@@ -225,9 +225,9 @@ There is no portability  requirement.
 
 **3.4.2. Performance**
 
-VLANs increase the connection speed of all network.
-VLANs are provide more secure connections for networks
-VLANs are decrease CPU overhead of network devices.	
+* VLANs increase the connection speed of all network.
+* VLANs are provide more secure connections for networks
+* VLANs are decrease CPU overhead of network devices.	
 
 **3.4.3. Usability**
 	
