@@ -161,3 +161,72 @@ _Figure 4_ shows Configure Management use case diagram. When participant entered
 10. If Admin want to create bridges between VLANs, he/she build a trunk link between router and switches which include selected VLANs.
 11. If Admin want to shutdown all connections, he/she enter "shutdown" command for all interfaces in interface-configuration interface.
 12. If Admin shutdown own computer or connection, he/she exit the VLAN which connected.
+
+**VOIP Management Use Case**
+
+**Use Case:**
+* IP Phone Call
+* Regular Phone Call
+* Call Ending
+* User Settings
+* Device Settings
+* Assign IP Address
+* Assign Phone Number
+* Shutdown Connection
+* Exit
+
+Diagram:
+![VOIP Management  Use Case](https://i.hizliresim.com/1GAMo5.jpg)
+
+_Figure 7: VOIP Management  Use Case_
+
+
+**Brief Description:**
+_Figure 7_ shows VoIP Management use case diagram. Diagram explains basic operations which are related to VoIP network of participant and admin. Participant and admin are able to use the following functions: User Settings, Device Settings and Shutdown Connection. Apart from these, participant can also use the IP Phone Call, Regular Phone Call, Call Ending and Admin can use Assign IP Address, Assign Phone Number and exit functions.
+
+**Initial Step-By-Step Description:**
+1. If participant want to IP Phone Call, he/she call any IP Phone Number in VLAN.
+2. If participant want to Regular Phone Call, he/she call any telephone number.
+3. If participant want to Call Ending, he/she put handset to handset place or push the handset button manually.
+4. If participant want to reach user settings, he/she push settings button, next user settings button in main menu.
+5. If participant want to reach device settings, he/she push settings button, next device settings button in main menu.
+6. If participant want to shutdown connection, he/she disconnect network media on hub which embedded back of IP Phone.
+7. If Admin want to change user settings, he/she enter Router’s Telephony Service Configuration and configure user settings of IP Phone.
+8. If Admin want to change device settings, he/she enter Router’s Telephony Service Configuration and configure device settings of IP Phone.
+9. If Admin want to Assign IP Address to IP Phone, he/she enters Router’s Telephony Service Configuration and assigns IP address to IP Phone.
+10. If Admin want to Assign Phone Number to IP Phone, he/she enters Router’s Telephony Service Configuration and assigns Phone Number to IP Phone.
+11. If Admin want to shutdown connection, he/she enter "shutdown" command for IP Phone interface in switch interface-configuration interface.
+12. If Admin shutdown own computer or connection, he/she exit the all devices which connected.
+
+### Performance Requirement
+
+Minimum requirement for attend to VLAN is any device which have internet connection.
+
+### Software System attributes
+
+**Portability**
+There is no portability  requirement.
+
+**Performance**
+VLANs increase the connection speed of all network.
+VLANs are provide more secure connections for networks
+VLANs are decrease CPU overhead of network devices.	
+
+**Usability**	
+There is no usability  requirement.
+
+**Adaptability**
+* VLANs created with very basic logic for Cisco Network devices in this project.
+* Commands can adaptable easily for non-Cisco Network devices.
+
+**Scalability**
+* Networks have scability for VLANs. Admin can create 1-4096 VLANs in one Network.
+* Also he/she can delete any VLAN except VLAN 1.
+* VLANs have scability. Admin add or delete interfaces as network allows. 
+
+**Safety Requirement**
+* Since only one participant uses the system at a time, there is no safetyrequirement.
+	
+## 4. REFERENCES
+1. https://www.cisco.com/c/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002.html
+2. http://ieeexplore.ieee.org/document/8093390/
