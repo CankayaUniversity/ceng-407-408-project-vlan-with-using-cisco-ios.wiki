@@ -40,5 +40,33 @@ _Figure 2: Network Diagram. This project is an example that uses the network set
 References
 1. [Network Diagram](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002.html)
 
+### Overview of the Document
 
- 
+The second part of the document describes functionalities of a Virtual Local Area Network : describing the and implementation of a Virtual Local Area Network with using Cisco Operating System. This design aims to design VLANs are commonly incorporated into network design making it easier for a network to support the goals of an organization. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
+
+## 2. OVERALL DESCRIPTION
+
+### Product Perspective
+
+Virtual Local Area Network Project is  defined Networks for  making easy to create and administration of logical groups which can communicate among themselves. In our Virtual Local Area Newtwork Project, Figure 3 explains that there are  6 different types of VLANs. with a total of 8 VLANs created.
+
+Created virtual local networks;
+* VLAN-1:  Default VLAN
+* VLAN-2 & 3 Basic VLAN
+* VLAN-4: Wireless VLAN
+* VLAN-5: VOIP VLAN
+* VLAN-6: VOIP Data VLAN
+* VLAN-99: Management VLAN
+
+![Design of a Virtual Local Area Network](https://i.hizliresim.com/LOq16V.jpg)
+
+_Figure 3:  Prototype 1_
+
+### Development Methodology
+
+For developing the project, we are using Scrum which is an agile software development process. There are some advantages of Scrum. The essence of each Sprint is the same, but it is divided into various sub-branches that differ in their process. It is aimed primarily at developing important requirements for the project. Scrum provides an environment that allows to build up a strong team. We define a 'goal' each time and every time, we do try to reach it together. Scrum shows the overall scenery of our on-going project. After every sprint, we have a new release which provides  the chance to try newly implemented components of the product (continuous integration). [4] Figure 4 represents four sprints of the project on the table. We schedule meetings every week and we discuss about both the implemented components and the future ones. Development team should have a daily meeting every morning which should be maximum 15 minutes. With this daily meeting, everybody knoweach other’s tasks. This meeting is an opportunity for the Scrum Team to develop itself. We can reduce the risk of conflicts and this makes development faster.It is better to show everything you’ve got and make the best of the feedback you get.Sometimes we change our components because there can be misunderstandings, but if youare working with Scrum, change is the norm and you have to tolerate changes which prevents future too large changes. Scrum is the most suitable methodology for the project.
+![All Sprints of the Project on the Table](https://i.hizliresim.com/yzO4ML.jpg)
+
+_Figure 4:  All Sprints of the Project on the Table_
+
+
