@@ -91,7 +91,7 @@ In recent years there has been rapid growth in cloud computing, social networkin
 
 The purpose of this project is to design VLAN that make easy to create and administration of logical groups which can communicate among themselves. VLAN as Logically Defined Networks.
 
-### ![An example of VLAN as Logically Defined Networks ](https://camo.githubusercontent.com/8abccd811f5ea81253c0d4169889c635a58eb031/68747470733a2f2f7777772e636973636f2e636f6d2f632f64616d2f656e2f75732f74642f692f3030303030312d3130303030302f31353030312d32303030302f31363530312d31373030302f31363735312e70732f5f6a63725f636f6e74656e742f72656e646974696f6e732f31363735312e6a7067)
+<h4>![An example of VLAN as Logically Defined Networks ](https://camo.githubusercontent.com/8abccd811f5ea81253c0d4169889c635a58eb031/68747470733a2f2f7777772e636973636f2e636f6d2f632f64616d2f656e2f75732f74642f692f3030303030312d3130303030302f31353030312d32303030302f31363530312d31373030302f31363735312e70732f5f6a63725f636f6e74656e742f72656e646974696f6e732f31363735312e6a7067)</h4>
 
 _Figure 1: shows an example of VLAN as Logically Defined Networks. There are 3 separate departments: engineering, marketing and accounting departments. Each department is assigned to another VLAN._
 
