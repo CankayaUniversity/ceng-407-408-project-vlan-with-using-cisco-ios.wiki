@@ -75,7 +75,7 @@ Created virtual local networks;
 
 _Figure 3:  Prototype 1_
 
-###2.1.1. Development Methodology
+### 2.1.1. Development Methodology
 
 For developing the project, we are using Scrum which is an agile software development process. There are some advantages of Scrum. The essence of each Sprint is the same, but it is divided into various sub-branches that differ in their process. It is aimed primarily at developing important requirements for the project. Scrum provides an environment that allows to build up a strong team. We define a 'goal' each time and every time, we do try to reach it together. Scrum shows the overall scenery of our on-going project. After every sprint, we have a new release which provides  the chance to try newly implemented components of the product (continuous integration). [4] _Figure 4_ represents four sprints of the project on the table. We schedule meetings every week and we discuss about both the implemented components and the future ones. Development team should have a daily meeting every morning which should be maximum 15 minutes. With this daily meeting, everybody knoweach other’s tasks. This meeting is an opportunity for the Scrum Team to develop itself. We can reduce the risk of conflicts and this makes development faster.It is better to show everything you’ve got and make the best of the feedback you get.Sometimes we change our components because there can be misunderstandings, but if youare working with Scrum, change is the norm and you have to tolerate changes which prevents future too large changes. Scrum is the most suitable methodology for the project.
 ![All Sprints of the Project on the Table](https://i.hizliresim.com/yzO4ML.jpg)
