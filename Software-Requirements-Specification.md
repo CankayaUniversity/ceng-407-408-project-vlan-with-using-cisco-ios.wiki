@@ -102,7 +102,7 @@ _Figure 4:  All Sprints of the Project on the Table_
 
 ## 3. REQUIREMENTS SPECIFICATION
 
-###3.1 External Interface Requirements
+### 3.1 External Interface Requirements
 
 **3.1.1. User interfaces**
 
@@ -120,7 +120,7 @@ There are no external software interface requirements.
 
 There are no external communications interface requirements.
 
-###3.2 Functional Requirements
+### 3.2 Functional Requirements
 
 **3.2.1. Internet  Management Use Case**
 
@@ -213,7 +213,7 @@ _Figure 7_ shows VoIP Management use case diagram. Diagram explains basic operat
 11. If Admin want to shutdown connection, he/she enter "shutdown" command for IP Phone interface in switch interface-configuration interface.
 12. If Admin shutdown own computer or connection, he/she exit the all devices which connected.
 
-###3.3 Performance Requirement
+### 3.3 Performance Requirement
 
 Minimum requirement for attend to VLAN is any device which have internet connection.
 
