@@ -39,7 +39,7 @@
             <li>
                <a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#31-external-interface-requirements">3.1 External Interface Requirements</a>
                <ul>
-                  <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#311-user-interfaces">3.1.1 Participants </a>
+                  <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#311-user-interfaces">3.1.1 User Interfaces </a>
                   <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#312-hardware-interfaces">3.1.2 Hardware Interfaces</a></li>
                   <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#313-software-interfaces">3.1.3 Software Interfaces </a></li>
                   <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#314-communications-interfaces">3.1.4 Communications Interfaces</a></li>
