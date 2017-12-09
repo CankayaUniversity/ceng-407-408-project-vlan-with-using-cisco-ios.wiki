@@ -297,6 +297,7 @@ Minimum requirement for attend to VLAN is any device which have internet connect
 There is no portability requirement.
 
 <h4>3.4.2. Performance</h4>
+
 * VLANs increase the connection speed of all network.
 * VLANs are provide more secure connections for networks
 * VLANs are decrease CPU overhead of network devices.	
@@ -305,10 +306,12 @@ There is no portability requirement.
 There is no usability requirement.
 
 <h4>3.4.4. Adaptability</h4>
+
 * VLANs created with very basic logic for Cisco Network devices in this project.
 * Commands can adaptable easily for non-Cisco Network devices.
 
 <h4>3.4.5. Scalability</h4>
+
 * Networks have scability for VLANs. Admin can create 1-4096 VLANs in one Network.
 * Also he/she can delete any VLAN except VLAN 1.
 * VLANs have scability. Admin add or delete interfaces as network allows. 
