@@ -105,6 +105,28 @@ References
 
 ### 1.3 Glossary
 
+| Command | Description |
+| --- | --- |
+| Cisco IOS | Cisco network devices need an operating system like PC. Cisco calls this OS the Internetworking Operating Systems (IOS). |
+| Router | Network layer device that determine the best path in forwarded network traffic. Routers forward packets between networks. Routers known as gateway in network topologies. Cisco 2911 that we used in our network is a new and trend router of Cisco. |
+| Switch | Data link layer device that forward frames according to destination address of frames. Cisco 2960 that we used in our network is a common switch of Cisco. |
+| Interface | Connection between two devices. Also configure ports with `interface` command in Cisco IOS. |
+| Cisco Packet Tracer | Cisco network simulation software. |
+| Network Topology | Arrangement of network devices and connections in a networking structure. |
+| VLAN Trunk | Trunk is a link (connection) type between devices. Trunking add VLAN identification informations in frame headers. In this way, many VLANs connected together with one trunk link. |
+| Broadcast Domain | Device group that will receive broadcast frame creating from any device in the same group. |
+| Campus LAN | Campus LAN build by interconnected LANs. All network equipments of Campus LAN owned by campus user. (University, company etc.) |
+| Access Point | Network device that create wireless connection for Wi-Fi devices to connect wired networks. |
+| DHCP | Dynamic Host Configuration Protocol. DHCP configure host parameters for connect hosts to network, such as IP address, Subnet Mask, Default Gateway etc. |
+| Media | Physical environments which transmitted data signals between network devices. |
+| Copper Straight-Through | Network media that use for connect to different type of devices. Such as, PC – Switch connection. |
+| Copper Cross-Over | Network media that use for connect to same type of devices. Such as, Router - Router connection. |
+| Subnet Mask | 32 bit IP address mask. Subnet Masks divides the IP addresses for networks and hosts. |
+| Default Gateway | Router that start forwarding packets to other networks. |
+| VoIP | Voice over Internet Protocol. VoIP deliver voice communications over IP with VoIP Phones. |
+| Participant | The user who interacts with the Virtual Local Area Network environment. |
+| Scrum | Scrum is a methodology which is an agile software development process. |
+
 ### 1.4 Overview of the Document
 
 The second part of the document describes functionalities of a Virtual Local Area Network : describing the and implementation of a Virtual Local Area Network with using Cisco Operating System. This design aims to design VLANs are commonly incorporated into network design making it easier for a network to support the goals of an organization. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
