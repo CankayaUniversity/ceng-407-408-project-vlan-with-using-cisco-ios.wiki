@@ -83,15 +83,15 @@ For developing the project, we are using Scrum which is an agile software develo
 _Figure 4:  All Sprints of the Project on the Table_
 
 
-### User Characteristic
+### 2.2 User Characteristic
 
-**Participants**	
+** 2.2.1. Participants**	
 * Participant must be a client of any VLAN.
 * Participant must connect to Internet.
 * Participant must have knowledge of networking softwares in computer OS.
 * Participant must have knowledge of network equipments on computer hardware.
 
-**Admin**
+** 2.2.2. Admin**
 * Admin must be administrator of network.
 * Admin must read and understand English language.
 * Admin must know how to use a computer.
@@ -102,27 +102,27 @@ _Figure 4:  All Sprints of the Project on the Table_
 
 ## 3. REQUIREMENTS SPECIFICATION
 
-### External Interface Requirements
+###3.1 External Interface Requirements
 
-**User interfaces**
+**3.1.1. User interfaces**
 
 The user interface will be worked any type of OS. Terminal which is most basic management tool of all OS and main interface of Cisco Network devices. 
 
-**Hardware interfaces**
+**3.1.2. Hardware interfaces**
 
 The configuration requires personel computer which have connection with Cisco Network devices. That connection can be provided with wired media (console cable) or remote connection (Telnet or SSH).
 
-**Software interfaces**
+**3.1.3. Software interfaces**
 
 There are no external software interface requirements.
 
-**Communications interfaces**
+**3.1.4. Communications interfaces**
 
 There are no external communications interface requirements.
 
-### Functional Requirements
+###3.2 Functional Requirements
 
-**Internet  Management Use Case**
+**3.2.1. Internet  Management Use Case**
 
 **Use Case:**
 * Connect
@@ -143,7 +143,7 @@ In Internet Management diagram (_Figure 3_) explains the basic operations which 
 3. If the password is invalid for the admin name, admin should re-login.
 4. Admin and Participant can exit from the connection.
 
-**Configure Management Use Case**
+**3.2.2. Configure Management Use Case**
 
 **Use Case:**
 * Attendance VLAN
@@ -177,7 +177,7 @@ _Figure 4_ shows Configure Management use case diagram. When participant entered
 11. If Admin want to shutdown all connections, he/she enter "shutdown" command for all interfaces in interface-configuration interface.
 12. If Admin shutdown own computer or connection, he/she exit the VLAN which connected.
 
-**VOIP Management Use Case**
+**3.2.3. VOIP Management Use Case**
 
 **Use Case:**
 * IP Phone Call
@@ -213,7 +213,7 @@ _Figure 7_ shows VoIP Management use case diagram. Diagram explains basic operat
 11. If Admin want to shutdown connection, he/she enter "shutdown" command for IP Phone interface in switch interface-configuration interface.
 12. If Admin shutdown own computer or connection, he/she exit the all devices which connected.
 
-### Performance Requirement
+###3.3 Performance Requirement
 
 Minimum requirement for attend to VLAN is any device which have internet connection.
 
