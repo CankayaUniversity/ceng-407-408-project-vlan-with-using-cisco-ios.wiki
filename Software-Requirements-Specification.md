@@ -71,13 +71,13 @@
 </div>
 
 ### List of Figures
-* [Figure 1 : An example of VLAN as Logically Defined Networks](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-1)
-* [Figure 2 : Network Diagram](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-2)
-* [Figure 3 : Design of Prototype 1](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-3)
-* [Figure 4 : All Sprints of the Project on the Table](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-4)
-* [Figure 5 : Internet Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-5)
-* [Figure 6 : Configure Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-6)
-* [Figure 7 : VOIP Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-7)
+* [Figure 1 : An example of VLAN as Logically Defined Networks](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-)
+* [Figure 2 : Network Diagram](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-1)
+* [Figure 3 : Design of Prototype 1](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-2)
+* [Figure 4 : All Sprints of the Project on the Table](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-3)
+* [Figure 5 : Internet Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-4)
+* [Figure 6 : Configure Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-5)
+* [Figure 7 : VOIP Management Use Case](https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#-6)
 
 ## 1. INTRODUCTION
 
