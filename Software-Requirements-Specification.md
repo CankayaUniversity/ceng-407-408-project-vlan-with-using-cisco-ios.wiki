@@ -41,6 +41,13 @@
       </ul>
       <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#33-performance-requirement">3.3 Performance Requirement</a></li>
       <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#34-software-system-attributes">3.4 Software System Attributes</a></li>
+      <ul>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#341-portability">3.4.1 Portability</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#342-performance">3.4.2 Performance</a>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#343-usability">3.4.3 Usability</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#344-adaptability">3.4.4 Adaptability</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#345-scalability">3.4.5 Scalability</a></li>
+      </ul>
       <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#35-safety-requirement">3.5 Safety Requirement</a>
     </ul></li>
     <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#4-references">4 References </a></li>
