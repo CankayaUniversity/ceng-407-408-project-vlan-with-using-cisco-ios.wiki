@@ -92,18 +92,18 @@ Admin
 
 ### External Interface Requirements
 
-## ## User interfaces
+**User interfaces**
 
 The user interface will be worked any type of OS. Terminal which is most basic management tool of all OS and main interface of Cisco Network devices. 
 
-Hardware interfaces
+**Hardware interfaces**
 
 The configuration requires personel computer which have connection with Cisco Network devices. That connection can be provided with wired media (console cable) or remote connection (Telnet or SSH).
 
-Software interfaces
+**Software interfaces**
 
 There are no external software interface requirements.
 
-Communications interfaces
+**Communications interfaces**
 
 There are no external communications interface requirements.
