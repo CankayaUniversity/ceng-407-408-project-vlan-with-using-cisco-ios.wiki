@@ -220,9 +220,11 @@ Minimum requirement for attend to VLAN is any device which have internet connect
 ### 3.4 Software System attributes
 
 **3.4.1. Portability**
+
 There is no portability  requirement.
 
 **3.4.2. Performance**
+
 VLANs increase the connection speed of all network.
 VLANs are provide more secure connections for networks
 VLANs are decrease CPU overhead of network devices.	
