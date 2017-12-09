@@ -72,14 +72,13 @@ _Figure 4:  All Sprints of the Project on the Table_
 
 ### User Characteristic
 
-Participants	
+**Participants**	
 * Participant must be a client of any VLAN.
 * Participant must connect to Internet.
 * Participant must have knowledge of networking softwares in computer OS.
 * Participant must have knowledge of network equipments on computer hardware.
 
-Admin
-
+**Admin**
 * Admin must be administrator of network.
 * Admin must read and understand English language.
 * Admin must know how to use a computer.
@@ -107,3 +106,27 @@ There are no external software interface requirements.
 **Communications interfaces**
 
 There are no external communications interface requirements.
+
+### Functional Requirements
+
+**Internet  Management Use Case**
+
+**Use Case:**
+* Connect
+* Configure as Admin
+* Exit
+ 
+Diagram:
+![Internet Management Use Case](https://i.hizliresim.com/V3Jv7j.jpg)
+
+_Figure 5: Internet Management Use Case_
+
+**Brief Description:**
+In Internet Management diagram (Figure 3) explains the basic operations which is related to entering system of participant and admin. Participant and admin are able to use the following function: Exit. Apart from these, participant can also use the Connect function and Admin can use the Configure as Admin functions.
+
+**Initial Step by Step Description:**
+1. Participant shall connect the Internet without configure.
+2. Admin shall configure to the system using password.
+3. If the password is invalid for the admin name, admin should re-login.
+4. Admin and Participant can exit from the connection.
+
