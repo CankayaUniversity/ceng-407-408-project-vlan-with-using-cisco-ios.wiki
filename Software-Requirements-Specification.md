@@ -89,7 +89,7 @@ The purpose of this document is describing the and implementation of a Virtual L
 
 In recent years there has been rapid growth in cloud computing, social networking technologies and internetworking technologies. Therefore, the need is increasing with each passing day that the Network Engineers all over the world. Network performance is an important factor in the productivity of an organization. One of the technologies used to improve network performance is the separation of large broadcast domains into smaller ones. Network Engineers want to reduce the need for expensive routers. In addition to this,they want to  data transmission that is more secure,minimize traffic. The project has become necessary to develop due to lack of these cloud computing, social networking technologies and internetworking technologies. Because of the above reasons, A virtual local area network (VLAN) will be investigated and applied in this project.
 
-The purpose of this project is to design VLAN that make easy to create and administration of logical groups which can communicate among themselves. VLAN as Logically Defined Networks.
+The purpose of this project is to design VLAN that make easy to create and administration of logical groups which can communicate among themselves. VLAN as Logically Defined Networks<h5>.</h5>
 
 ### ![An example of VLAN as Logically Defined Networks ](https://camo.githubusercontent.com/8abccd811f5ea81253c0d4169889c635a58eb031/68747470733a2f2f7777772e636973636f2e636f6d2f632f64616d2f656e2f75732f74642f692f3030303030312d3130303030302f31353030312d32303030302f31363530312d31373030302f31363735312e70732f5f6a63725f636f6e74656e742f72656e646974696f6e732f31363735312e6a7067)
 
