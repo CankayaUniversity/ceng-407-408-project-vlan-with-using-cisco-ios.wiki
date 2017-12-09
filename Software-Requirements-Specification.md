@@ -294,18 +294,15 @@ Minimum requirement for attend to VLAN is any device which have internet connect
 ### 3.4 Software System Attributes
 
 <h4>3.4.1. Portability</h4>
-
-There is no portability  requirement.
+There is no portability requirement.
 
 <h4>3.4.2. Performance</h4>
-
 * VLANs increase the connection speed of all network.
 * VLANs are provide more secure connections for networks
 * VLANs are decrease CPU overhead of network devices.	
 
 <h4>3.4.3. Usability</h4>
-	
-There is no usability  requirement.
+There is no usability requirement.
 
 <h4>3.4.4. Adaptability</h4>
 * VLANs created with very basic logic for Cisco Network devices in this project.
@@ -315,9 +312,10 @@ There is no usability  requirement.
 * Networks have scability for VLANs. Admin can create 1-4096 VLANs in one Network.
 * Also he/she can delete any VLAN except VLAN 1.
 * VLANs have scability. Admin add or delete interfaces as network allows. 
+* Since only one participant uses the system at a time
 
 ### 3.5 Safety Requirement
-* Since only one participant uses the system at a time, there is no safetyrequirement.
+There is no safety requirement.
 	
 ## 4. REFERENCES
 1. https://www.cisco.com/c/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002.html
