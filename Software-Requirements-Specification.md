@@ -1,7 +1,5 @@
 * [WebSite](https://vlan-project.wixsite.com/vlan-project)
 
-# Software Requirements Specification
-
 ## Design and Implementation of a Virtual Local Area Network with using Cisco Operating System
 
 ### Özde ÖZAŞ-201311043,  Buğra YILMAZ-201311061, Esra Nur YÜCEL-201311063
