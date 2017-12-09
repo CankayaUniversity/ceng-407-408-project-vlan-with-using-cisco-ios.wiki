@@ -321,4 +321,5 @@ There is no safety requirement.
 	
 ## 4. REFERENCES
 1. https://www.cisco.com/c/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002.html
-2. S. Al-Zaghir, S. T. Özyer and M. Al-Dagdoog, "Recruitment of security features for securing VTP3 domain in campus environment" Computer Science and Engineering (UBMK), 2017 International Conference on, Antalya, Turkey, October 5-8, 2017. Available: http://ieeexplore.ieee.org/document/8093390/
+2. S. Al-Zaghir, S. T. Özyer and M. Al-Dagdoog, "Recruitment of security features for securing VTP3 domain in campus environment" Computer Science and Engineering (UBMK), 2017 International Conference on, Antalya, Turkey, October 5-8, 2017.
+Available: http://ieeexplore.ieee.org/document/8093390/
