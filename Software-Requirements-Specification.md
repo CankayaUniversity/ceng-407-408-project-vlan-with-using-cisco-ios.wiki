@@ -105,7 +105,7 @@ References
 
 ### 1.3 Glossary
 
-| Command | Description |
+| Term | Definition |
 | --- | --- |
 | Cisco IOS | Cisco network devices need an operating system like PC. Cisco calls this OS the Internetworking Operating Systems (IOS). |
 | Router | Network layer device that determine the best path in forwarded network traffic. Routers forward packets between networks. Routers known as gateway in network topologies. Cisco 2911 that we used in our network is a new and trend router of Cisco. |
