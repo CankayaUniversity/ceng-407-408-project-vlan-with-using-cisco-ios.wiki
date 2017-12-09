@@ -229,7 +229,8 @@ VLANs increase the connection speed of all network.
 VLANs are provide more secure connections for networks
 VLANs are decrease CPU overhead of network devices.	
 
-**3.4.3. Usability**	
+**3.4.3. Usability**
+	
 There is no usability  requirement.
 
 **3.4.4. Adaptability**
