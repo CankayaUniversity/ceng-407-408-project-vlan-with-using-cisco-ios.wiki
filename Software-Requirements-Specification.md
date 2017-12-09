@@ -5,14 +5,26 @@
 
 <div><h4>Table of Contents</h4>
   <ul>
-    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#1-introduction">Introduction</a>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#1-introduction">1 Introduction</a>
     <ul>
-      <li><a href="#heading-111">Heading 1.1.1</a></li>
-      <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  some bold italic</a>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#11-purpose">1.1 Purpose</a></li>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#12-scope-of-project">1.2 Scope of Project</a>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#13-glossary">1.3 Glossary</a>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#14-overview-of-the-document">1.4 Overview of the Document</a>
     </ul></li>
-    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#history">History</a>
+    <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#2-overall-description">2 Overall Description</a>
     <ul>
-      <li><a href="#heading-201">Heading 2.0.1</a></li>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#21-product-perspective">2.1 Product Perspective</a></li>
+      <ul>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#211-development-methodology">2.1.1 Development Methodology</a></li>
+      </ul>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#22-user-characteristic">2.2 User Characteristic</a>
+      <ul>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#211-development-methodology">2.1.1 Development Methodology</a></li>
+        <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#211-development-methodology">2.1.1 Development Methodology</a></li>
+      </ul>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#13-glossary">1.3 Glossary</a>
+      <li><a href="https://github.com/CankayaUniversity/ceng-407-408-project-vlan-with-using-cisco-ios/wiki/Software-Requirements-Specification#14-overview-of-the-document">1.4 Overview of the Document</a>
     </ul></li>
   </ul>
 </div>
@@ -85,13 +97,13 @@ _Figure 4:  All Sprints of the Project on the Table_
 
 ### 2.2 User Characteristic
 
-**2.2.1. Participants**	
+<h4>2.2.1. Participants</h4>	
 * Participant must be a client of any VLAN.
 * Participant must connect to Internet.
 * Participant must have knowledge of networking softwares in computer OS.
 * Participant must have knowledge of network equipments on computer hardware.
 
-**2.2.2. Admin**
+<h4>2.2.2. Admin</h4>
 * Admin must be administrator of network.
 * Admin must read and understand English language.
 * Admin must know how to use a computer.
@@ -104,25 +116,25 @@ _Figure 4:  All Sprints of the Project on the Table_
 
 ### 3.1 External Interface Requirements
 
-**3.1.1. User interfaces**
+<h4>3.1.1. User interfaces</h4>
 
 The user interface will be worked any type of OS. Terminal which is most basic management tool of all OS and main interface of Cisco Network devices. 
 
-**3.1.2. Hardware interfaces**
+<h4>3.1.2. Hardware interfaces</h4>
 
 The configuration requires personel computer which have connection with Cisco Network devices. That connection can be provided with wired media (console cable) or remote connection (Telnet or SSH).
 
-**3.1.3. Software interfaces**
+<h4>3.1.3. Software interfaces</h4>
 
 There are no external software interface requirements.
 
-**3.1.4. Communications interfaces**
+<h4>3.1.4. Communications interfaces</h4>
 
 There are no external communications interface requirements.
 
 ### 3.2 Functional Requirements
 
-**3.2.1. Internet  Management Use Case**
+<h4>3.2.1. Internet  Management Use Case</h4>
 
 **Use Case:**
 * Connect
@@ -143,7 +155,7 @@ In Internet Management diagram (_Figure 3_) explains the basic operations which 
 3. If the password is invalid for the admin name, admin should re-login.
 4. Admin and Participant can exit from the connection.
 
-**3.2.2. Configure Management Use Case**
+<h4>3.2.2. Configure Management Use Case</h4>
 
 **Use Case:**
 * Attendance VLAN
@@ -177,7 +189,7 @@ _Figure 4_ shows Configure Management use case diagram. When participant entered
 11. If Admin want to shutdown all connections, he/she enter "shutdown" command for all interfaces in interface-configuration interface.
 12. If Admin shutdown own computer or connection, he/she exit the VLAN which connected.
 
-**3.2.3. VOIP Management Use Case**
+<h4>3.2.3. VOIP Management Use Case</h4>
 
 **Use Case:**
 * IP Phone Call
@@ -219,25 +231,25 @@ Minimum requirement for attend to VLAN is any device which have internet connect
 
 ### 3.4 Software System attributes
 
-**3.4.1. Portability**
+<h4>3.4.1. Portability</h4>
 
 There is no portability  requirement.
 
-**3.4.2. Performance**
+<h4>3.4.2. Performance</h4>
 
 * VLANs increase the connection speed of all network.
 * VLANs are provide more secure connections for networks
 * VLANs are decrease CPU overhead of network devices.	
 
-**3.4.3. Usability**
+<h4>3.4.3. Usability</h4>
 	
 There is no usability  requirement.
 
-**3.4.4. Adaptability**
+<h4>3.4.4. Adaptability</h4>
 * VLANs created with very basic logic for Cisco Network devices in this project.
 * Commands can adaptable easily for non-Cisco Network devices.
 
-**3.4.5. Scalability**
+<h4>3.4.5. Scalability</h4>
 * Networks have scability for VLANs. Admin can create 1-4096 VLANs in one Network.
 * Also he/she can delete any VLAN except VLAN 1.
 * VLANs have scability. Admin add or delete interfaces as network allows. 
