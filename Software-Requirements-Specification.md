@@ -70,3 +70,40 @@ For developing the project, we are using Scrum which is an agile software develo
 _Figure 4:  All Sprints of the Project on the Table_
 
 
+### User Characteristic
+
+Participants	
+* Participant must be a client of any VLAN.
+* Participant must connect to Internet.
+* Participant must have knowledge of networking softwares in computer OS.
+* Participant must have knowledge of network equipments on computer hardware.
+
+Admin
+
+* Admin must be administrator of network.
+* Admin must read and understand English language.
+* Admin must know how to use a computer.
+* Admin must know how to remoted or wired connect to Cisco Network devices.  
+* Admin must have knowledge of configure Cisco Network devices 
+* Admin must know VLAN creating techniques.
+
+
+## 3. REQUIREMENTS SPECIFICATION
+
+### External Interface Requirements
+
+## ## User interfaces
+
+The user interface will be worked any type of OS. Terminal which is most basic management tool of all OS and main interface of Cisco Network devices. 
+
+Hardware interfaces
+
+The configuration requires personel computer which have connection with Cisco Network devices. That connection can be provided with wired media (console cable) or remote connection (Telnet or SSH).
+
+Software interfaces
+
+There are no external software interface requirements.
+
+Communications interfaces
+
+There are no external communications interface requirements.
