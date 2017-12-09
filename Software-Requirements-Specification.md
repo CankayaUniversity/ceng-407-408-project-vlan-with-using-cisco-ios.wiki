@@ -128,7 +128,7 @@ In Internet Management diagram (_Figure 3_) explains the basic operations which 
 3. If the password is invalid for the admin name, admin should re-login.
 4. Admin and Participant can exit from the connection.
 
-**Configure Management Use Case **
+**Configure Management Use Case**
 
 **Use Case:**
 * Attendance VLAN
