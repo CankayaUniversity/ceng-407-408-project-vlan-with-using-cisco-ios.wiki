@@ -1,10 +1,9 @@
-<h1> Software Design Document </h1>
 
 <h2> Design and Implementation of a Virtual Local Area Network with using Cisco Operating System </h2>
 
 Özde ÖZAŞ-201311043, Buğra YILMAZ-201311061, Esra Nur YÜCEL-201311063
 
-28/12/2017
+30/12/2017
 
 <h4> List of Figures </h4>
 
@@ -259,7 +258,5 @@ _Figure 7:_ Trunk link between two VLAN-aware bridges.
 ![Access link between a VLAN-aware bridge and a VLAN-unaware device.](https://i.hizliresim.com/0GYOqV.png)
 
 _Figure 8:_ Access link between a VLAN-aware bridge and a VLAN-unaware device.
-
-
 
 
