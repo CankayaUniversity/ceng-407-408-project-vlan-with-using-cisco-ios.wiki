@@ -128,15 +128,15 @@ _Figure 5:_ Architecture Design of VLANs
 
 **Post Conditions:** None
 
-**Priority: **Medium
+**Priority:** Medium
 
 <h4> 2.2.2. Configure Management </h4>
 
-**Summary: **This system is used by participant and admin. Participant can attend to VLANand exit from the system. Admin can attend to VLAN, create VLAN, change VLAN name, delete VLAN, add interface to VLAN, delete interface to VLAN, create bridges between VLANs, shutdown all connectionsand exit from the system.
+**Summary:** This system is used by participant and admin. Participant can attend to VLANand exit from the system. Admin can attend to VLAN, create VLAN, change VLAN name, delete VLAN, add interface to VLAN, delete interface to VLAN, create bridges between VLANs, shutdown all connectionsand exit from the system.
 
-**Actor: **Participant, Admin
+**Actor:** Participant, Admin
 
-**Precondition: **Participant must starts the device which have internet connection. Admin must connect network device configuration interface.
+**Precondition:** Participant must starts the device which have internet connection. Admin must connect network device configuration interface.
 
 **Basic Sequence:**
 
@@ -152,19 +152,19 @@ _Figure 5:_ Architecture Design of VLANs
 10. Admin can shutdown all connections in Command Line Interface of network devices.
 11. Participant and admin can exit from the system by shutdown software or device.
 
-**Exception: **Password input can be failed.
+**Exception:** Password input can be failed.
 
-**Post Conditions: **None
+**Post Conditions:** None
 
-**Priority: **Medium
+**Priority:** Medium
 
 <h4> 2.2.3. VOIP Management </h4>
 
 **Summary:** This system is used by participant and admin. Participant can IP phone call, regular phone call, end call, change user settings, change device settings andshutdown phone connection in the system. Admin can change user settings, change device settings, assign IP address to IP phones, assign phone number to IP phones, shutdown connections and exit from the system.
 
-**Actor: **Participant, Admin
+**Actor:** Participant, Admin
 
-**Precondition: **Participant must have and start the IP Phone. Admin must connect network device configuration interface.
+**Precondition:** Participant must have and start the IP Phone. Admin must connect network device configuration interface.
 
 **Basic Sequence:**
 
@@ -183,11 +183,11 @@ _Figure 5:_ Architecture Design of VLANs
 13. Admin can shutdown IP Phone connections in Command Line Interface of Router’s Telephony Service configuration.
 14. Admin can exit from the system by shutdown software or router.
 
-**Exception: **Password input can be failed.
+**Exception:** Password input can be failed.
 
-**Post Conditions: **None
+**Post Conditions:** None
 
-**Priority: **Medium
+**Priority:** Medium
 
 <h2> 3. PROTOTYPE OF VLAN PROJECT </h2>
 
@@ -195,7 +195,7 @@ _Figure 5:_ Architecture Design of VLANs
 
 ![Prototype of VLAN Project with using Cisco Operating System](https://i.hizliresim.com/4GE6gY.jpg)
 
-_Figure 6: _Prototype of VLAN Project with using Cisco Operating System
+_Figure 6:_ Prototype of VLAN Project with using Cisco Operating System
 
 <h4> 3.1.1. VLAN names and Functions </h4>
 
@@ -246,11 +246,11 @@ The VOIP Data VLANs use hubs between phones to connect cables. In other words, i
 
 ![Trunk link between two VLAN-aware bridges.](https://i.hizliresim.com/OyGQq3.png)
 
-_Figure 7: _Trunk link between two VLAN-aware bridges.
+_Figure 7:_ Trunk link between two VLAN-aware bridges.
 
 ![Access link between a VLAN-aware bridge and a VLAN-unaware device.](https://i.hizliresim.com/0GYOqV.png)
 
-_Figure 8: _Access link between a VLAN-aware bridge and a VLAN-unaware device.
+_Figure 8:_ Access link between a VLAN-aware bridge and a VLAN-unaware device.
 
 
 
