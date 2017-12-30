@@ -92,7 +92,7 @@ Gantt Chart in Figure 4 includes three parts which are research & documentation 
 
 ![Gantt Chart of Work Plan](https://i.hizliresim.com/o6bBnQ.jpg )
 
-_Figure 3:_Gantt Chart of Work Plan
+_Figure 3:_ Gantt Chart of Work Plan
 
 <h4> 2.1.1. Class Diagram </h4>
 
