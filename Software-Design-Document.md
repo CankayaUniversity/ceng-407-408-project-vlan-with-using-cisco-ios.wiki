@@ -7,21 +7,22 @@
 28/12/2017
 
 <h4> List of Figures </h4>
-* Figure 1: An example of VLAN
-*  
-* Figure 2: All Sprints of the Project on the Table
 
-* Figure 3: The Gantt Chart of Work Plan
+Figure 1: An example of VLAN
+ 
+Figure 2: All Sprints of the Project on the Table
 
-* Figure 4: Class Diagram of Simulacrum project
+Figure 3: The Gantt Chart of Work Plan
 
-* Figure 5: Architecture Design of Simulation
+Figure 4: Class Diagram of Simulacrum project
 
-* Figure 6: Prototype of VLAN Project with using Cisco Operating System
+Figure 5: Architecture Design of Simulation
 
-* Figure 7: Trunk link between two VLAN aware bridges
+Figure 6: Prototype of VLAN Project with using Cisco Operating System
 
-* Figure 8: Access link between a VLAN-aware bridge and a VLAN-unaware device
+Figure 7: Trunk link between two VLAN aware bridges
+
+Figure 8: Access link between a VLAN-aware bridge and a VLAN-unaware device
 
 <h2> 1. INTRODUCTION </h2>
 <h3> Purpose </h3>
