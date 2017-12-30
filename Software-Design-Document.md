@@ -98,7 +98,7 @@ _Figure 3:_ Gantt Chart of Work Plan
 
 ![Class Diagram of Simulacrum Project](https://i.hizliresim.com/ZO8G2g.jpg)
 
-_Figure 4:_Class Diagram of Simulacrum Project
+_Figure 4:_ Class Diagram of Simulacrum Project
 
 _Figure 4_ displays information about connections between the systems. HostDevice Class is the starting system. It is responsible for connections between actors and other two main systems. Actor class represents all the users who use the system. Participant class is for users who will use the host device for connection network by attending any VLAN. Admin class is for actor which manages the system. Switch class is the switch device in network design. Interface class represent physical ethernet ports on switch device. Vlan class is show vlan information in upper interface class. Router class is router device in network design. TelephonyService class represent VoIP informations in router. DHCP IP Pool class manage IP address pool in router’s telephony service. 
 
@@ -110,9 +110,9 @@ _Figure 5:_ Architecture Design of VLANs
 
 <h4> 2.2.1 Internet Management </h4>
 
-**Summary: **This system is used by participant and admin. Participant can connect and exit from the system. In addition to this, admin can configure network devicesand exit from the system.
+**Summary:** This system is used by participant and admin. Participant can connect and exit from the system. In addition to this, admin can configure network devicesand exit from the system.
 
-**Actor: **Participant, Admin
+**Actor:** Participant, Admin
 
 **Precondition:** Participant must starts the device which have internet connection. Admin must connectnetwork device configuration interface.
 
