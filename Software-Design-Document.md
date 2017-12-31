@@ -6,9 +6,9 @@
 30/12/2017
 
 #### Table of Contents
-- [Heading **some bold** 1](#heading-some-bold-1)
-    - [Heading 1.1 _some italic_](#-1-introduction-)
-    - [Heading 1.1.1](#heading-111)
+- [Introduction](#-1-introduction-)
+    - [Purpose](#-purpose-)
+    - [Heading 1.1.1](#-purpose-)
     - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
     - [Heading 1.1.1](#heading-111)
     - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
@@ -21,6 +21,7 @@
         - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
 - [Heading 2](#heading-2)
     - [Heading 2.0.1](#heading-201)
+        - [Heading 2.0.1](#heading-201)
         - [Heading 2.0.1](#heading-201)
     - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
         - [Heading 1.1.1](#heading-111)
@@ -47,7 +48,7 @@ Figure 7: Trunk link between two VLAN aware bridges
 Figure 8: Access link between a VLAN-aware bridge and a VLAN-unaware device
 
 <h2> 1. INTRODUCTION </h2>
-<h3> Purpose </h3>
+<h3> 1.1 Purpose </h3>
 
 The purpose of this Software Design Document is providing the details of project titled as “Design and Implementation of a Virtual Local Area Network with using Cisco Operating System”.
 
@@ -56,7 +57,7 @@ The organizations of the designs can change frequently and in this case we have 
 
 The purpose of this project is describing the implementation of a Virtual Local Area Network with using Cisco Operating System. This design aims to design VLANs are commonly incorporated into network design making it easier for a network to support the goals of an organization. The project will cover how to code VLANs and VLAN trunks. It will also examine security considerations and strategies relating to VLANs and trunks, and best practices for VLAN implementation and design. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, In order to provide a better comprehension, this SDD includes various diagrams such as UML diagram of the project, activity diagram and block diagram.
 
-<h3> Scope </h3>
+<h3> 1.2 Scope </h3>
 
 This document contains a complete description of the design of VLAN:  is the logical grouping of network users and resources on a local area network (LAN) and is assigned to ports on the switch.
 
@@ -88,7 +89,7 @@ There are a few things to consider when designing VLANs.
 * Feasibility criterion: [9] The maximum number of hosts a VLAN can have is determined by the size of the IP block it is assigned. For example, a VLAN with a /24 IP block can have no more than 256 hosts.
 * Performance and cost criteria: [10] Hosts in the same VLAN belong to the same broadcast domain, and it is important to keep the cost of broadcast trafﬁc small.
 
-<h3> Glossary </h3>
+<h3> 1.3 Glossary </h3>
 
 | Term | Definition |
 | --- | --- |
@@ -115,7 +116,7 @@ There are a few things to consider when designing VLANs.
 | Block Diagram | The type of schema which the components in the system are displayed in blocks. |
 | SDD | Software Design Document. |
 
-<h3> Overview of Document </h3>
+<h3> 1.4 Overview of Document </h3>
 	
 The remaining chapters and their contents are listed below.
 
@@ -124,7 +125,7 @@ Also it contains class diagram of the system and architecture design of the proj
 	
 Section 3 is related to prototype. In this section, we have shown the sample of VLANs in the prototype and have described simulation.
  
-<h3> Motivation </h3>
+<h3> 1.5 Motivation </h3>
 
 We are a group of students in computer engineering department who are interested in social networking technologies and internetworking technologies. As a group, we have taken the course of internetworking, computer network and data communications for a better understanding in Network management. We aimed to design VLAN that make easy to create and administration of logical groups which can communicate among themselves in this project. We have used the Cisco IOS (Internetworking Operating Systems) and Packet Tracer Simulation program were used to coding the switches and network design in this project. So in order to increase our knowledge in this field, we have researched cloud technologies and buffer overflow algorithms. For virtual local area network technologies, firstly we have install Packet Tracer Simulation which we can design vlan. We have read documents for how to design VLAN in Cisco Certified Network Associate Study Guide. 
 
@@ -151,7 +152,7 @@ Gantt Chart in Figure 4 includes three parts which are research & documentation 
 
 _Figure 3:_ Gantt Chart of Work Plan
 
-<h4> 2.1.1. Class Diagram </h4>
+<h4> 2.1.1 Class Diagram </h4>
 
 ![Class Diagram of Simulacrum Project](https://i.hizliresim.com/ZO8G2g.jpg)
 
@@ -187,7 +188,7 @@ _Figure 5:_ Architecture Design of VLANs
 
 **Priority:** Medium
 
-<h4> 2.2.2. Configure Management </h4>
+<h4> 2.2.2 Configure Management </h4>
 
 **Summary:** This system is used by participant and admin. Participant can attend to VLANand exit from the system. Admin can attend to VLAN, create VLAN, change VLAN name, delete VLAN, add interface to VLAN, delete interface to VLAN, create bridges between VLANs, shutdown all connectionsand exit from the system.
 
@@ -215,7 +216,7 @@ _Figure 5:_ Architecture Design of VLANs
 
 **Priority:** Medium
 
-<h4> 2.2.3. VOIP Management </h4>
+<h4> 2.2.3 VOIP Management </h4>
 
 **Summary:** This system is used by participant and admin. Participant can IP phone call, regular phone call, end call, change user settings, change device settings andshutdown phone connection in the system. Admin can change user settings, change device settings, assign IP address to IP phones, assign phone number to IP phones, shutdown connections and exit from the system.
 
@@ -254,7 +255,7 @@ _Figure 5:_ Architecture Design of VLANs
 
 _Figure 6:_ Prototype of VLAN Project with using Cisco Operating System
 
-<h4> 3.1.1. VLAN names and Functions </h4>
+<h4> 3.1.1 VLAN names and Functions </h4>
 
 In our project, we designed a total of 8 virtual local area networks. VLANs are named:
 
@@ -296,7 +297,7 @@ The voice VLAN feature enables access ports to carry IP voice traffic from an IP
 
 The VOIP Data VLANs use hubs between phones to connect cables. In other words, it behaves like any other VLAN but can be connected to the phone.
 
-<h4> 3.1.2. Types of Connections for Project </h4>
+<h4> 3.1.2 Types of Connections for Project </h4>
 
 * Trunk Link
 * Access Link
@@ -308,3 +309,17 @@ _Figure 7:_ Trunk link between two VLAN-aware bridges.
 ![Access link between a VLAN-aware bridge and a VLAN-unaware device.](https://i.hizliresim.com/0GYOqV.png)
 
 _Figure 8:_ Access link between a VLAN-aware bridge and a VLAN-unaware device.
+
+<h2> 4. REFERENCES </h2>
+
+1. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
+2. R. Mahajan, D. Wetherall, and T. Anderson, “Understanding BGP misconﬁguration,” in Proc. ACM SIGCOMM, Aug. 2002.
+3. Z. Kerravala, “Conﬁguration management delivers business resiliency,” The Yankee Group, Nov. 2002. 
+4. S. Narain, “Network conﬁguration management via model ﬁnding,” in Proc. Large Installations Systems Administration (LISA) Conference, 2005.
+5. IEEE Computer Society, “IEEE Standard for Local and metropolitan area networks,” Virtual Bridged Local Area Networks. 2006, pp. 2.
+6. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
+7. https://www.cisco.com/c/en/us/td/docs/ios/wlan/configuration/guide/15_1/wl_15_1_book/wi_cfg_vlans.pdf
+8. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
+9. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
+10. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
+11. https://www.cisco.com/c/en/us/td/docs/ios/wlan/configuration/guide/15_1/wl_15_1_book/wi_cfg_vlans.pd
