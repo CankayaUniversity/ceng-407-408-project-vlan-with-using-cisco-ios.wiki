@@ -7,7 +7,7 @@
 
 #### Table of Contents
 - [Heading **some bold** 1](#heading-some-bold-1)
-    - [Heading 1.1 _some italic_](#heading-11-some-italic)
+    - [Heading 1.1 _some italic_](#-1-introduction-)
     - [Heading 1.1.1](#heading-111)
     - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
     - [Heading 1.1.1](#heading-111)
