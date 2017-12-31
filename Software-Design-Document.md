@@ -318,4 +318,4 @@ _Figure 8:_ Access link between a VLAN-aware bridge and a VLAN-unaware device.
 8. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
 9. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
 10. Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
-11. https://www.cisco.com/c/en/us/td/docs/ios/wlan/configuration/guide/15_1/wl_15_1_book/wi_cfg_vlans.pd
+11. https://www.cisco.com/c/en/us/td/docs/ios/wlan/configuration/guide/15_1/wl_15_1_book/wi_cfg_vlans.pdf
