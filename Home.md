@@ -10,4 +10,4 @@ Welcome to the ceng-407-408-project-vlan-with-using-cisco-ios wiki!
 
 * [Website](https://vlan-project.wixsite.com/vlan-project)
 
-* [Project Work Plan](https://docs.google.com/spreadsheets/d/1PRkXVFp8PryCZ96_zk7xSLOnAoUdJZ5kltq8iRjvVPI/edit?usp=sharing)
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/1wVBhernAnMZ5CwlAlCmZ48qXPedAxEvocGjHIAHWG0Y/edit?usp=sharing)
