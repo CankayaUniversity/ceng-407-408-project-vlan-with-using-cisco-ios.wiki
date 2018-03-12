@@ -213,7 +213,7 @@ Network Engineer can write command â€œtelnet ***.***.*.* (IP Address of Switch)â
 
 ![network3](https://i.hizliresim.com/Lb0LpJ.png)
 
-![network4](https://i.hizliresim.com/dOER2L.png)
+![n4](https://i.hizliresim.com/Lb0LlV.png)
 
 <h3> 6.2 VLAN </h3>
 
