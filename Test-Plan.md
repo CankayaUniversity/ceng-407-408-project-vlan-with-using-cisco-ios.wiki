@@ -211,5 +211,28 @@ Network Engineer can write command â€œtelnet ***.***.*.* (IP Address of Switch)â
 
 ![network2](https://i.hizliresim.com/oOl1Yq.png)
 
+![network3](https://i.hizliresim.com/Lb0LpJ.png)
+
+![network4](https://i.hizliresim.com/dOER2L.png)
+
+<h3> 6.2 VLAN </h3>
+
+![vlan1](https://i.hizliresim.com/dOER0V.png)
+
+![vlan2](https://i.hizliresim.com/76Z4MW.png)
+
+![vlan3](https://i.hizliresim.com/lORVjX.png)
+
+<h3> 6.3 Devices </h3>
+
+![d1](https://i.hizliresim.com/Z9R0EV.png)
+
+![d2](https://i.hizliresim.com/qGnrWd.png)
+
+![d3](https://i.hizliresim.com/D7qayo.png)
+
+![d4](https://i.hizliresim.com/oOl16X.png)
+
+![d5](https://i.hizliresim.com/0EAQGY.png)
 
 
