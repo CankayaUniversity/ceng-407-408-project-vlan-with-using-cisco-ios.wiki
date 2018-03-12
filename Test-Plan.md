@@ -20,7 +20,7 @@
     - [5.2 Overview](#-12-Overview-)
     - [5.3 Scope](#-13-Scope-)
 
-- [6. Detailed Test Cases](#-6-Detailed-Test-Cases-)
+- [6. DETAILED TEST CACES](#-6-DETAILED-TEST-CACES-)
     - [6.1 Network](#-11-Network-)
     - [6.2 Vlan](#-12-Vlan-)
     - [6.3 Devices](#-13-Devices-)
