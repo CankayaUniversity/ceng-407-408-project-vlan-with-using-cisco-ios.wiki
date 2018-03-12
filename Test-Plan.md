@@ -1,4 +1,4 @@
-## ÇANKAYA UNIVERSITY
+## CANKAYA UNIVERSITY
 ## FACULTY OF ENGINEERING
 ## COMPUTER ENGINEERING DEPARTMENT
 
@@ -47,3 +47,6 @@ Advisor: Sibel Tarıyan Özyer
     - [6.2 Vlan](#-12-Vlan-)
     - [6.3 Devices](#-13-Devices-)
 
+1. INTRODUCTION
+1.1 Version Control
+![version control](https://i.hizliresim.com/Z9RlOg.png)
