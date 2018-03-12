@@ -54,9 +54,11 @@ Advisor: Sibel Tarıyan Özyer
 ![version control](https://i.hizliresim.com/Z9RlOg.png)
 
 <h3> 1.2 Overview </h3>
+
 The use case of Design and Implementation of a Virtual Local Area Network with using Cisco Operating System users namely network engineer and user which had been determined in SRS document will be tested.
 
 <h3> 1.3 Scope </h3>
+
 This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.
 
 <h3> 1.4 Terminology </h3>
@@ -65,6 +67,64 @@ This document encapsulates the test plan of the use cases, test design specifica
 
 ![devamı](https://i.hizliresim.com/bBRPpV.png)
 
+<h2> 2.FEATURES TO BE TESTED </h2>
+
+This section lists and gives a brief description of all the major features to be tested. For each major feature there will be a Test Design Specification added at the end of this document.
+
+In our project, we designed a total of 8 virtual local area networks. VLANs are named:
+
+* Vlan1 is default Vlan.
+* Vlan2 & Vlan3 are basic Vlan.
+* Vlan4 is a wireless Vlan.
+* Vlan5 is a VOIP Vlan.
+* Vlan6 is a VOIP data Vlan.
+* Vlan90 is a native Vlan.
+* Vlan99 is a management Vlan.
+
+### VLAN-1 (Default Vlan)
+
+The virtual switch supports the each it of these VLAN types. The purpose of each is to assist in the management of VLAN assignments and traffic flow through the virtual switch.
+
+Cisco switches always have Vlan1 that the default Vlan. We can't change or delete the default VLAN, it is mandatory.
+
+### VLAN-90 ( Native Vlan)
+
+The native VLAN is the only VLAN which is not tagged in a trunk. In other words, native VLAN frames are transmitted unchanged. Native Vlan traffic traverse untagged. There is no tagging.
+
+### VLAN-99 ( Management Vlan)
+
+Management VLAN is used for managing the switch from a remote location by using protocols such as telnet, SSH, SNMP, syslog etc. It is used to support remote connections from network administrators. Normally the Management VLAN is VLAN 1. But you can use any VLAN as a management VLAN. 
+
+### VLAN-2 & VLAN-3 (Basic Vlan)
+
+Basic VLANs is defined Networks for making easy to create and administration of logical groups which can communicate among themselves.
+
+### VLAN-4 Wireless VLAN
+
+The basic wireless components of a VLAN consist of an access point and a client associated to it through wireless technology. The access point is physically connected through a trunk port to the network VLAN switch on which the VLAN is configured. The physical connection to the VLAN switch is through the access point Ethernet port. 
+
+### VLAN-5 VOIP VLAN
+
+The voice VLAN feature enables access ports to carry IP voice traffic from an IP phone.
+
+### VLAN-6 VOIP DATA VLAN
+
+The VOIP Data VLANs use hubs between phones to connect cables. In other words, it behaves like any other VLAN but can be connected to the phone.
+
+<h3> 2.1 Network </h3>
+
+Network Engineer can connect and exit from the system. In addition to this, admin can configure network devices and exit from the system. Network engineer can IP phone call, regular phone call, end call, change user settings, change device settings and shutdown phone connection in the system. Network engineer can change user settings, change device settings, assign IP address to IP phones, assign phone number to IP phones, shutdown connections and exit from the system. Engineer must have and start the IP Phone. Network engineer must connect network device configuration interface.
+
+<h3> 2.2 Virtual Local Area Network </h3>
+
+This part includes test cases and test plan of VLAN. In our project, we designed a total of 8 virtual local area networks. Network engineer can attend to VLAN and exit from the system. Engineer and management can attend to VLAN, create VLAN, change VLAN name, delete VLAN, add interface to VLAN, delete interface to VLAN, create bridges between VLANs, shutdown all connections and exit from the system.
+
+![cisco](https://i.hizliresim.com/QVGjjy.jpg)
+
+Figure 1:  95% of the test cases passed of VLAN Project with using Cisco Operating System
 
 
+<h3> 2.3 Devices </h3>
+
+The switches support the each it of these VLAN types. The purpose of each is to assist in the management of VLAN assignments and traffic flow through the virtual switch. Network engineer must start the device which has internet connection. Network engineer must connect network device configuration interface. Network engineer can connect the network device and configuredevice by Command Line Interface
 
