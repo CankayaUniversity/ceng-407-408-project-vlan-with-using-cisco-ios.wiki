@@ -128,3 +128,59 @@ Figure 1:  95% of the test cases passed of VLAN Project with using Cisco Operati
 
 The switches support the each it of these VLAN types. The purpose of each is to assist in the management of VLAN assignments and traffic flow through the virtual switch. Network engineer must start the device which has internet connection. Network engineer must connect network device configuration interface. Network engineer can connect the network device and configuredevice by Command Line Interface
 
+<h2> 3. ITEM PASS/FAIL CRITERIA </h2>
+
+<h3> 3.1 Exit Criteria </h3>
+
+* 100% of the test cases are executed
+* 95% of the test cases passed
+* All High and Medium Priority test cases passed
+
+<h2> 4. REFERENCES </h2>
+
+[1] Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
+[2] R. Mahajan, D. Wetherall, and T. Anderson, “Understanding BGP misconﬁguration,” in Proc. ACM SIGCOMM, Aug. 2002.
+[3] https://www.cisco.com/c/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002.html
+[4] http://ieeexplore.ieee.org/document/8093390/
+
+<h2> 5. TEST DESIGN SPECIFICATIONS </h2>
+
+<h3> 5.1 Network </h3>
+
+<h4> 5.1.1 Subfeatures to be tested </h4>
+
+<h5> 5.1.1.1 Device Connection </h5>
+
+Network Engineer can write command “show status” in Command Line Interface. After command entered, a CLI display which connected all devices include routers in network.
+
+<h5> 5.1.1.2 Package Send </h5>
+
+Network Engineer can write command “ping ***.***.*.* (IP Address)” in Command Prompt of OS. After command entered, a Command Prompt display package sending operation.
+
+<h5> 5.1.1.3 IP Phone Call </h5>
+
+Network Engineer can enter the number on IP Phone. After number entered, anIP Phone which called must ring.
+
+<h5> 5.1.1.4 Dynamic IP Control </h5>
+Network Engineer can write command “ip config” in Command Prompt of OS. After command entered, a Command Prompt display IP information of device.
+
+5.2 	VLAN
+5.2.1 Subfeatures to be tested
+5.2.1.1	Device Connection
+Network Engineer can write command “show status” in Command Line Interface. After command entered, a CLI display which connected all devices in VLAN.
+5.2.1.2	Package Send
+Network Engineer can write command “ping ***.***.*.* (IP Address)” in Command Prompt of OS. After command entered, a Command Prompt display package sending operation. IP Address must in same VLAN.
+5.2.1.3	Security
+Network Engineer have to shut down the router device in network. After that, engineer can write command “ping ***.***.*.* (IP Address)” in Command Prompt of OS. After command entered, a Command Prompt display must successful package sending operation in same VLAN.
+
+5.3 	Devices
+5.3.1 Subfeatures to be tested
+5.3.1.1	Router Control
+Network Engineer can write command “show status” in Command Line Interface of Router. After command entered, a CLI display router’s status and connected all devices of router.
+5.3.1.2	Switch Control
+Network Engineer can write command “show status” in Command Line Interface of Switch. After command entered, a CLI display switch’s status and connected all devices of router.
+5.3.1.3	User Device Control
+Network Engineer can write command “ping ***.***.*.* (IP Address)” in Command Prompt of OS. After command entered, a Command Prompt display package sending operation.
+5.3.1.4	Management Device Control
+Network Engineer can write command “telnet ***.***.*.* (IP Address of Switch)” in Command Prompt of OS. After command entered, a Command Prompt display CLI of Switch.
+
