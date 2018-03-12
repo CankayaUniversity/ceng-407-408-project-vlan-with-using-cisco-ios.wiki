@@ -164,23 +164,49 @@ Network Engineer can enter the number on IP Phone. After number entered, anIP Ph
 <h5> 5.1.1.4 Dynamic IP Control </h5>
 Network Engineer can write command “ip config” in Command Prompt of OS. After command entered, a Command Prompt display IP information of device.
 
-5.2 	VLAN
-5.2.1 Subfeatures to be tested
-5.2.1.1	Device Connection
+<h3> 5.2 VLAN </h3>
+
+<h4> 5.2.1 Subfeatures to be tested </h4>
+
+<h5> 5.2.1.1 Device Connection </h5>
+
 Network Engineer can write command “show status” in Command Line Interface. After command entered, a CLI display which connected all devices in VLAN.
-5.2.1.2	Package Send
+
+<h5> 5.2.1.2 Package Send </h5>
+
 Network Engineer can write command “ping ***.***.*.* (IP Address)” in Command Prompt of OS. After command entered, a Command Prompt display package sending operation. IP Address must in same VLAN.
-5.2.1.3	Security
+
+<h5> 5.2.1.3 Security </h5>
+
 Network Engineer have to shut down the router device in network. After that, engineer can write command “ping ***.***.*.* (IP Address)” in Command Prompt of OS. After command entered, a Command Prompt display must successful package sending operation in same VLAN.
 
-5.3 	Devices
-5.3.1 Subfeatures to be tested
-5.3.1.1	Router Control
+<h3> 5.3 Devices </h3>
+
+<h4> 5.3.1 Subfeatures to be tested </h4>
+
+<h5> 5.3.1.1 Router Control </h5>
+
 Network Engineer can write command “show status” in Command Line Interface of Router. After command entered, a CLI display router’s status and connected all devices of router.
-5.3.1.2	Switch Control
+
+<h5> 5.3.1.2 Switch Control </h5>
+
 Network Engineer can write command “show status” in Command Line Interface of Switch. After command entered, a CLI display switch’s status and connected all devices of router.
-5.3.1.3	User Device Control
+
+<h5> 5.3.1.3 User Device Control </h5>
+
 Network Engineer can write command “ping ***.***.*.* (IP Address)” in Command Prompt of OS. After command entered, a Command Prompt display package sending operation.
-5.3.1.4	Management Device Control
+
+<h5> 5.3.1.4 Management Device Control </h5>
+
 Network Engineer can write command “telnet ***.***.*.* (IP Address of Switch)” in Command Prompt of OS. After command entered, a Command Prompt display CLI of Switch.
+
+<h2> 6. Detailed Test Cases </h2>
+
+<h3> 6.1  Network </h3>
+
+![network1](https://i.hizliresim.com/D7qaky.png)
+
+![network2](https://i.hizliresim.com/oOl1Yq.png)
+
+
 
