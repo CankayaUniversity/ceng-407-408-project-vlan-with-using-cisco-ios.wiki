@@ -1,11 +1,11 @@
 #### Table of Contents
 - [1. INTRODUCTION](#-1-introduction-)
-    - [1.1 Version Control](#-11-Version Control-)
+    - [1.1 Version Control](#-11-Version-Control-)
     - [1.2 Overview](#-12-Overview-)
     - [1.3 Scope](#-13-Scope-)
     - [1.4 Terminology](#-14-Terminology-)
     
-- [2. FEATURES TO BE TESTED](#-2-FEATURES TO BE TESTED-)
+- [2. FEATURES TO BE TESTED](#-2-FEATURES-TO-BE-TESTED-)
     - [2.1 VLAN Design Approach](#-21-vlan-design-approach-)
         - [2.1.1 Class Diagram](#-211-class-diagram-)
     - [2.2 Architecture Design of Simulation](#-22-architecture-design-of-simulation-)
