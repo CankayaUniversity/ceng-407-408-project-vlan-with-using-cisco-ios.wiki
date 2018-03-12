@@ -47,6 +47,24 @@ Advisor: Sibel Tarıyan Özyer
     - [6.2 Vlan](#-12-Vlan-)
     - [6.3 Devices](#-13-Devices-)
 
-1. INTRODUCTION
-1.1 Version Control
+<h2> 1. INTRODUCTION </h2>
+
+<h3> 1.1 Version Control </h3>
+
 ![version control](https://i.hizliresim.com/Z9RlOg.png)
+
+<h3> 1.2 Overview </h3>
+The use case of Design and Implementation of a Virtual Local Area Network with using Cisco Operating System users namely network engineer and user which had been determined in SRS document will be tested.
+
+<h3> 1.3 Scope </h3>
+This document encapsulates the test plan of the use cases, test design specifications and the test cases correspond to test plan.
+
+<h3> 1.4 Terminology </h3>
+
+![terminology](https://i.hizliresim.com/A1PjX7.png)
+
+![devamı](https://i.hizliresim.com/bBRPpV.png)
+
+
+
+
