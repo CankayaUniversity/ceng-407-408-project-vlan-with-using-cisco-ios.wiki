@@ -139,8 +139,11 @@ The switches support the each it of these VLAN types. The purpose of each is to 
 <h2> 4. REFERENCES </h2>
 
 [1] Reference: Xin Sun, Yu-Wei E. Sung, Sunil D. Krothapalli, and Sanjay G. Rao , “A Systematic Approach for Evolving VLAN Designs”, IEEE INFOCOM, 2010.
+
 [2] R. Mahajan, D. Wetherall, and T. Anderson, “Understanding BGP misconﬁguration,” in Proc. ACM SIGCOMM, Aug. 2002.
+
 [3] https://www.cisco.com/c/en/us/support/docs/switches/catalyst-3750-series-switches/45002-intervlan3750-45002.html
+
 [4] http://ieeexplore.ieee.org/document/8093390/
 
 <h2> 5. TEST DESIGN SPECIFICATIONS </h2>
